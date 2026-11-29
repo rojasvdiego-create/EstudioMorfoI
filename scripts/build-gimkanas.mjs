@@ -42,7 +42,12 @@ async function buildGimkana(section) {
     const figure = figures.get(row.figureId);
     const sourceId = row.sourceId ?? primarySourceId;
     const stem = row.question?.trim();
-    const key = `${figure?.cell}:${normalizeShortAnswer(stem ?? '')}`;
+    const markers = row.imageMarkers ?? figure?.markers ?? [];
+    if (!validMarkers(markers)) throw new Error(`Marcador de pregunta inválido: ${row.id}`);
+    const target = row.imageMarkers?.length
+      ? `${row.figureId}:${markers.map(({ x, y }) => `${x},${y}`).join('/')}`
+      : figure?.cell;
+    const key = `${target}:${normalizeShortAnswer(stem ?? '')}`;
     if (!figure || row.id !== `q${String(index + 1).padStart(3, '0')}`
       || !stem || seen.has(key) || !row.topic?.trim() || !row.subtopic?.trim() || !row.explanation?.trim()) {
       throw new Error(`Enunciado inválido, duplicado o sin figura en ${bank}: ${row.id}`);
@@ -58,8 +63,6 @@ async function buildGimkana(section) {
       !Number.isInteger(page) || page < 1 || page > STUDY_SOURCES[sourceId].pages)) {
       throw new Error(`Páginas de estudio inválidas en ${bank}: ${row.id}`);
     }
-    const markers = row.imageMarkers ?? figure.markers;
-    if (!validMarkers(markers)) throw new Error(`Marcador de pregunta inválido: ${row.id}`);
     seen.add(key);
     used.add(figure.image);
     return {

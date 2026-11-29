@@ -426,7 +426,7 @@ function Workspace({ questions, sectionId, onSelectSection }) {
               <h2>{controlCount ? 'Control formativo y práctica adicional' : 'De la imagen a la característica'}</h2>
               <p>{section.gimkana.description}</p>
               <div className="gimkana-sources">
-                {section.sourceIds.map(id => <a className="text-button" key={id} href={sourceUrl(null, id)} target="_blank" rel="noreferrer"><FileText size={16}/>{controlCount ? STUDY_SOURCES[id].name : `Consultar la ${section.gimkana.classLabel}`}<ArrowUpRight size={14}/></a>)}
+                {section.sourceIds.map(id => <a className="text-button" key={id} href={sourceUrl(null, id)} target="_blank" rel="noreferrer"><FileText size={16}/>{section.sourceIds.length > 1 ? STUDY_SOURCES[id].name : `Consultar la ${section.gimkana.classLabel}`}<ArrowUpRight size={14}/></a>)}
               </div>
             </div>
             <div className="solemne-source-actions">

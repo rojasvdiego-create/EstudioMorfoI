@@ -1,0 +1,2802 @@
+[
+  {
+    "figureId": "p02-f01",
+    "topic": "Médula ósea y nichos",
+    "subtopic": "Inmunohistoquímica",
+    "question": "En esta preparación de médula ósea con inmunotinción CD117 y contraste con azul de metileno, ¿qué célula identifica la pauta de la clase en A?",
+    "acceptedAnswers": [
+      "HSC",
+      "Célula troncal hematopoyética",
+      "Célula madre hematopoyética",
+      "Célula madre hematopoyética CD117 positiva",
+      "Célula troncal hematopoyética CD117 positiva",
+      "Célula madre hematopoyética CD117+",
+      "Célula troncal hematopoyética CD117+",
+      "Hematopoietic stem cell"
+    ],
+    "explanation": "La pauta identifica la célula marcada como una célula troncal hematopoyética (HSC) mediante inmunotinción para CD117. CD117 también se expresa en otros precursores y mastocitos. La confirmación de una HSC requiere más evidencia que este marcador aislado.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      15,
+      17
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 88.972,
+        "y": 37.483
+      }
+    ],
+    "id": "q001"
+  },
+  {
+    "figureId": "p03-f01",
+    "topic": "Médula ósea y nichos",
+    "subtopic": "Identificación de nichos",
+    "question": "En este corte de hueso esponjoso, ¿qué nicho hematopoyético corresponde a la región marcada con A?",
+    "acceptedAnswers": [
+      "Nicho endosteal",
+      "Nicho osteoblástico",
+      "Nicho endostal",
+      "Nicho hematopoyético endosteal",
+      "Nicho hematopoyético osteoblástico"
+    ],
+    "explanation": "A se ubica en la médula, junto a la superficie de una trabécula ósea. Esa posición orienta al nicho endosteal u osteoblástico, que se asocia con el mantenimiento de células troncales en reposo.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      19,
+      20
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 30.232,
+        "y": 16.738
+      }
+    ],
+    "id": "q002"
+  },
+  {
+    "figureId": "p03-f01",
+    "topic": "Médula ósea y nichos",
+    "subtopic": "Identificación de nichos",
+    "question": "En este corte de hueso esponjoso, ¿qué nicho hematopoyético corresponde a la región marcada con A?",
+    "acceptedAnswers": [
+      "Nicho vascular",
+      "Nicho perivascular",
+      "Nicho medular vascular",
+      "Nicho hematopoyético vascular",
+      "Nicho hematopoyético perivascular"
+    ],
+    "explanation": "En la región medular marcada se reconocen perfiles de vasos entre células hematopoyéticas. El nicho vascular corresponde al microambiente alrededor de estos vasos.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      19,
+      20
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 23.954,
+        "y": 34.361
+      }
+    ],
+    "id": "q003"
+  },
+  {
+    "figureId": "p03-f01",
+    "topic": "Médula ósea y nichos",
+    "subtopic": "Estructura ósea",
+    "question": "En este corte de hueso esponjoso teñido con hematoxilina y eosina, ¿qué estructura señala A?",
+    "acceptedAnswers": [
+      "Trabécula ósea",
+      "Trabécula",
+      "Trabécula de hueso",
+      "Trabécula de hueso esponjoso",
+      "Trabécula de tejido óseo"
+    ],
+    "explanation": "La marca se sitúa en una banda de matriz ósea eosinófila que delimita espacios medulares. En el hueso esponjoso, estas bandas se organizan en trabéculas.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      20
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 80.125,
+        "y": 43.833
+      }
+    ],
+    "id": "q004"
+  },
+  {
+    "figureId": "p03-f01",
+    "topic": "Médula ósea y nichos",
+    "subtopic": "Vaso de la médula ósea",
+    "question": "En este corte de hueso esponjoso teñido con hematoxilina y eosina, ¿qué estructura señala A?",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Capilar sinusoidal",
+      "Sinusoide",
+      "Sinusoide medular",
+      "Sinusoide de la médula ósea",
+      "Sinusoide sanguíneo",
+      "Capilar sinusoidal medular"
+    ],
+    "explanation": "La marca está en una luz vascular irregular con células sanguíneas dentro del espacio medular. El capilar sinusoide constituye un componente de la irrigación de la médula ósea.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      20,
+      43,
+      44
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 42.366,
+        "y": 42.654
+      }
+    ],
+    "id": "q005"
+  },
+  {
+    "figureId": "p03-f01",
+    "topic": "Médula ósea y nichos",
+    "subtopic": "Componente celular del estroma",
+    "question": "En este corte de hueso esponjoso teñido con hematoxilina y eosina, ¿qué célula señala A?",
+    "acceptedAnswers": [
+      "Adipocito unilocular",
+      "Adipocito",
+      "Adipocito blanco",
+      "Célula adiposa unilocular",
+      "Célula adiposa blanca",
+      "Célula grasa unilocular"
+    ],
+    "explanation": "El perfil redondeado y claro corresponde a un adipocito unilocular. Durante el procesamiento histológico se extrae su gran gota lipídica y queda una zona clara en la célula.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      20,
+      43,
+      46
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 64.795,
+        "y": 89.952
+      }
+    ],
+    "id": "q006"
+  },
+  {
+    "figureId": "p04-f01",
+    "sourceId": "hemato14",
+    "topic": "Eritropoyesis",
+    "subtopic": "Identificación en frotis",
+    "question": "¿Qué célula señala A?",
+    "acceptedAnswers": [
+      "Eritroblasto policromatófilo",
+      "Eritroblasto policromático",
+      "Normoblasto policromatófilo",
+      "Normoblasto policromático"
+    ],
+    "explanation": "El eritroblasto policromatófilo conserva su núcleo y muestra citoplasma de tonalidad entre azul y rosada. El color resulta del aporte conjunto del ARN ribosomal y de la hemoglobina en formación.",
+    "sourcePages": [
+      22,
+      23
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 60.68,
+        "y": 53.51
+      }
+    ],
+    "id": "q007"
+  },
+  {
+    "figureId": "p04-f02",
+    "sourceId": "hemato14",
+    "topic": "Eritropoyesis",
+    "subtopic": "Identificación en frotis",
+    "question": "¿Qué célula señala A?",
+    "acceptedAnswers": [
+      "Eritroblasto policromatófilo",
+      "Eritroblasto policromático",
+      "Normoblasto policromatófilo",
+      "Normoblasto policromático"
+    ],
+    "explanation": "El núcleo de este eritroblasto está condensado y el citoplasma se tiñe de gris violáceo a medida que se acumula hemoglobina. La segunda célula nucleada del mismo campo corresponde a una etapa más avanzada.",
+    "sourcePages": [
+      22,
+      23
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 39.82,
+        "y": 46.81
+      }
+    ],
+    "id": "q008"
+  },
+  {
+    "figureId": "p04-f02",
+    "sourceId": "hemato14",
+    "topic": "Eritropoyesis",
+    "subtopic": "Identificación en frotis",
+    "question": "¿Qué célula señala A?",
+    "acceptedAnswers": [
+      "Eritroblasto ortocromático",
+      "Eritroblasto ortocromatófilo",
+      "Eritroblasto ortocromófilo",
+      "Eritroblasto acidófilo",
+      "Eritroblasto oxífilo",
+      "Normoblasto",
+      "Normoblasto ortocromático",
+      "Normoblasto acidófilo"
+    ],
+    "explanation": "El eritroblasto ortocromático tiene núcleo picnótico y un citoplasma ya cercano al del eritrocito maduro por su contenido de hemoglobina. Es la última etapa del linaje que conserva el núcleo.",
+    "sourcePages": [
+      22,
+      23
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 46.05,
+        "y": 63.6
+      }
+    ],
+    "id": "q009"
+  },
+  {
+    "figureId": "p04-f03",
+    "sourceId": "hemato14",
+    "topic": "Eritropoyesis",
+    "subtopic": "Identificación en frotis",
+    "question": "¿Qué célula señala A?",
+    "acceptedAnswers": [
+      "Eritroblasto ortocromático",
+      "Eritroblasto ortocromatófilo",
+      "Eritroblasto ortocromófilo",
+      "Eritroblasto acidófilo",
+      "Eritroblasto oxífilo",
+      "Normoblasto",
+      "Normoblasto ortocromático",
+      "Normoblasto acidófilo"
+    ],
+    "explanation": "La célula tiene un núcleo pequeño, denso y excéntrico, compatible con un eritroblasto ortocromático en la etapa de expulsión nuclear. Tras perder el núcleo, la célula se convierte en reticulocito.",
+    "sourcePages": [
+      22,
+      23
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 45.03,
+        "y": 51.68
+      }
+    ],
+    "id": "q010"
+  },
+  {
+    "figureId": "p04-f04",
+    "sourceId": "hemato14",
+    "topic": "Eritropoyesis",
+    "subtopic": "Identificación en frotis",
+    "question": "¿Qué célula señala A?",
+    "acceptedAnswers": [
+      "Reticulocito",
+      "Eritrocito policromatófilo",
+      "Eritrocito policromático",
+      "Reticulocito medular"
+    ],
+    "explanation": "El reticulocito carece de núcleo y tiene un tono gris azulado por restos de ARN ribosomal. En el frotis ese tono se distingue del rosa más uniforme de los eritrocitos maduros vecinos.",
+    "sourcePages": [
+      22,
+      23,
+      24
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 26.0,
+        "y": 41.56
+      }
+    ],
+    "id": "q011"
+  },
+  {
+    "figureId": "p04-f04",
+    "sourceId": "hemato14",
+    "topic": "Eritropoyesis",
+    "subtopic": "Identificación en frotis",
+    "question": "¿Qué célula señala A?",
+    "acceptedAnswers": [
+      "Reticulocito",
+      "Eritrocito policromatófilo",
+      "Eritrocito policromático",
+      "Reticulocito medular"
+    ],
+    "explanation": "La célula señalada es anucleada y conserva un matiz violáceo que orienta a reticulocito. Esta célula inmadura conserva ribosomas y termina de madurar en uno a dos días tras ingresar en la circulación.",
+    "sourcePages": [
+      22,
+      23,
+      24
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 52.77,
+        "y": 43.2
+      }
+    ],
+    "id": "q012"
+  },
+  {
+    "figureId": "p04-f04",
+    "sourceId": "hemato14",
+    "topic": "Eritropoyesis",
+    "subtopic": "Identificación en frotis",
+    "question": "¿Qué célula señala A?",
+    "acceptedAnswers": [
+      "Eritrocito",
+      "Eritrocito maduro",
+      "Hematíe",
+      "Glóbulo rojo",
+      "Glóbulo rojo maduro"
+    ],
+    "explanation": "El eritrocito maduro tiene citoplasma rosado y carece de núcleo. La palidez central corresponde al menor grosor del disco bicóncavo en su centro.",
+    "sourcePages": [
+      22,
+      23
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 80.98,
+        "y": 55.4
+      }
+    ],
+    "id": "q013"
+  },
+  {
+    "figureId": "p05-f01",
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Identificación en corte",
+    "question": "¿Qué estructura señala A?",
+    "acceptedAnswers": [
+      "Colonia eritroide",
+      "Islote eritroide",
+      "Islote eritroblástico",
+      "Colonia eritroblástica",
+      "Isla eritroblástica",
+      "Islote de eritroblastos"
+    ],
+    "explanation": "La agrupación marcada corresponde a una colonia eritroide. En un islote eritroblástico, los precursores se organizan alrededor de un macrófago de soporte.",
+    "sourcePages": [
+      25,
+      26,
+      45
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 61.48,
+        "y": 17.53
+      }
+    ],
+    "id": "q014"
+  },
+  {
+    "figureId": "p05-f01",
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Identificación en corte",
+    "question": "¿Qué estructura señala A?",
+    "acceptedAnswers": [
+      "Colonia eritroide",
+      "Islote eritroide",
+      "Islote eritroblástico",
+      "Colonia eritroblástica",
+      "Isla eritroblástica",
+      "Islote de eritroblastos"
+    ],
+    "explanation": "La marca indica una agrupación de células del linaje eritroide. Las colonias eritroides pueden localizarse cerca de los capilares sinusoides, como ocurre en este sector del corte.",
+    "sourcePages": [
+      25,
+      26,
+      45
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 23.6,
+        "y": 49.91
+      }
+    ],
+    "id": "q015"
+  },
+  {
+    "figureId": "p05-f01",
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Identificación en corte",
+    "question": "¿Qué estructura señala A?",
+    "acceptedAnswers": [
+      "Colonia eritroide",
+      "Islote eritroide",
+      "Islote eritroblástico",
+      "Colonia eritroblástica",
+      "Isla eritroblástica",
+      "Islote de eritroblastos"
+    ],
+    "explanation": "La marca indica un grupo de precursores eritroides en maduración. El macrófago central del islote proporciona hierro y retira núcleos expulsados durante la maduración.",
+    "sourcePages": [
+      25,
+      26,
+      45
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 81.96,
+        "y": 55.47
+      }
+    ],
+    "id": "q016"
+  },
+  {
+    "figureId": "p05-f01",
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Identificación en corte",
+    "question": "¿Qué estructura señala A?",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Capilar sinusoidal",
+      "Sinusoide",
+      "Sinusoide medular",
+      "Sinusoide de la médula ósea",
+      "Capilar sinusoide medular"
+    ],
+    "explanation": "El capilar sinusoide se reconoce por su luz ancha e irregular, que contiene células sanguíneas. Su endotelio constituye la interfaz entre el tejido hematopoyético y la circulación.",
+    "sourcePages": [
+      26,
+      43,
+      44
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 80.3,
+        "y": 16.6
+      }
+    ],
+    "id": "q017"
+  },
+  {
+    "figureId": "p05-f01",
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Identificación en corte",
+    "question": "¿Qué estructura señala A?",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Capilar sinusoidal",
+      "Sinusoide",
+      "Sinusoide medular",
+      "Sinusoide de la médula ósea",
+      "Capilar sinusoide medular"
+    ],
+    "explanation": "La marca señala una luz vascular medular situada junto a la agrupación de células eritroides. Los sinusoides tienen endotelio plano, lámina basal inconstante y células adventiciales en su superficie externa.",
+    "sourcePages": [
+      26,
+      44,
+      45
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 20.63,
+        "y": 54.35
+      }
+    ],
+    "id": "q018"
+  },
+  {
+    "figureId": "p05-f01",
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Identificación en corte",
+    "question": "¿Qué estructura señala A?",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Capilar sinusoidal",
+      "Sinusoide",
+      "Sinusoide medular",
+      "Sinusoide de la médula ósea",
+      "Capilar sinusoide medular"
+    ],
+    "explanation": "El espacio amplio e irregular contiene células sanguíneas y forma parte de un sinusoide medular. Estos capilares facilitan la incorporación a la circulación de productos del tejido hematopoyético.",
+    "sourcePages": [
+      26,
+      43,
+      44
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 57.21,
+        "y": 64.53
+      }
+    ],
+    "id": "q019"
+  },
+  {
+    "figureId": "p05-f01",
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Identificación en corte",
+    "question": "¿Qué célula señala A?",
+    "acceptedAnswers": [
+      "Megacariocito",
+      "Megacariocito maduro",
+      "Megacariocito medular"
+    ],
+    "explanation": "El megacariocito sobresale por su tamaño frente a las células vecinas y por su núcleo grande y lobulado. De su citoplasma proceden las plaquetas.",
+    "sourcePages": [
+      26,
+      35,
+      45
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 35.57,
+        "y": 41.54
+      }
+    ],
+    "id": "q020"
+  },
+  {
+    "figureId": "p05-f01",
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Identificación en corte",
+    "question": "¿Qué célula señala A?",
+    "acceptedAnswers": [
+      "Megacariocito",
+      "Megacariocito maduro",
+      "Megacariocito medular"
+    ],
+    "explanation": "El gran perfil celular marcado posee un núcleo lobulado y citoplasma abundante, rasgos de un megacariocito. Su tamaño y poliploidía reflejan la endomitosis de sus precursores.",
+    "sourcePages": [
+      26,
+      35
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 47.43,
+        "y": 83.97
+      }
+    ],
+    "id": "q021"
+  },
+  {
+    "figureId": "p05-f01",
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Identificación en corte",
+    "question": "¿Qué célula señala A?",
+    "acceptedAnswers": [
+      "Adipocito unilocular",
+      "Adipocito",
+      "Adipocito medular",
+      "Adipocito blanco",
+      "Célula adiposa unilocular",
+      "Célula adiposa blanca"
+    ],
+    "explanation": "Se reconoce un adipocito unilocular por su gran espacio claro y redondeado, ocupado originalmente por una sola gota de lípidos. Esa gota desplaza el citoplasma hacia la periferia.",
+    "sourcePages": [
+      26,
+      43,
+      46
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 75.38,
+        "y": 88.37
+      }
+    ],
+    "id": "q022"
+  },
+  {
+    "question": "¿Qué célula señala A? Indica su etapa de maduración y su linaje.",
+    "acceptedAnswers": [
+      "Mielocito neutrófilo",
+      "Mielocito neutrofílico",
+      "Mielocito del linaje neutrófilo",
+      "Mielocito de la serie neutrófila",
+      "Mielocito de neutrófilo",
+      "Mielocito de la serie neutrofílica"
+    ],
+    "explanation": "A indica un mielocito de la serie neutrófila. Los gránulos específicos finos ya orientan al linaje. El núcleo conserva un contorno ovalado sin la escotadura profunda propia del metamielocito.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      29,
+      30
+    ],
+    "topic": "Granulopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p06-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 53.707,
+        "y": 31.237
+      }
+    ],
+    "id": "q023"
+  },
+  {
+    "question": "¿Qué célula señala A? Indica su etapa de maduración y su linaje.",
+    "acceptedAnswers": [
+      "Mielocito eosinófilo",
+      "Mielocito eosinofílico",
+      "Mielocito del linaje eosinófilo",
+      "Mielocito de la serie eosinófila",
+      "Mielocito de eosinófilo",
+      "Mielocito de la serie eosinofílica"
+    ],
+    "explanation": "A indica un mielocito eosinófilo. La granulación específica rojiza o cobriza orienta al linaje y el contorno nuclear todavía relativamente redondeado permite distinguir esta etapa del metamielocito.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      29,
+      30
+    ],
+    "topic": "Granulopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p06-f02",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 50.0,
+        "y": 41.24
+      }
+    ],
+    "id": "q024"
+  },
+  {
+    "question": "¿Qué célula señala A? Indica su etapa de maduración y su linaje.",
+    "acceptedAnswers": [
+      "Mielocito basófilo",
+      "Mielocito basofílico",
+      "Mielocito del linaje basófilo",
+      "Mielocito de la serie basófila",
+      "Mielocito de basófilo",
+      "Mielocito de la serie basofílica"
+    ],
+    "explanation": "La lámina identifica A como mielocito basófilo. La granulación específica oscura orienta al linaje. En esta etapa el núcleo aún no tiene la escotadura definida de un metamielocito.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      29,
+      30
+    ],
+    "topic": "Granulopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p06-f03",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 57.499,
+        "y": 42.396
+      }
+    ],
+    "id": "q025"
+  },
+  {
+    "question": "¿Qué célula señala A? Indica su etapa de maduración y su linaje.",
+    "acceptedAnswers": [
+      "Metamielocito neutrófilo",
+      "Metamielocito neutrofílico",
+      "Metamielocito del linaje neutrófilo",
+      "Metamielocito de la serie neutrófila",
+      "Metamielocito de neutrófilo",
+      "Metamielocito de la serie neutrofílica"
+    ],
+    "explanation": "A muestra un metamielocito neutrófilo. El núcleo presenta la escotadura marcada que distingue al metamielocito, mientras que los gránulos específicos finos corresponden al linaje neutrófilo.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      29,
+      30
+    ],
+    "topic": "Granulopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p06-f04",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 46.275,
+        "y": 60.012
+      }
+    ],
+    "id": "q026"
+  },
+  {
+    "question": "¿Qué célula señala A? Indica su etapa de maduración y su linaje.",
+    "acceptedAnswers": [
+      "Metamielocito eosinófilo",
+      "Metamielocito eosinofílico",
+      "Metamielocito del linaje eosinófilo",
+      "Metamielocito de la serie eosinófila",
+      "Metamielocito de eosinófilo",
+      "Metamielocito de la serie eosinofílica"
+    ],
+    "explanation": "A apunta al metamielocito eosinófilo. Combina un núcleo claramente escotado con gránulos específicos grandes de tonalidad cobriza. El núcleo todavía no se alarga como una banda.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      29,
+      30
+    ],
+    "topic": "Granulopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p06-f05",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 48.243,
+        "y": 52.697
+      }
+    ],
+    "id": "q027"
+  },
+  {
+    "question": "¿Qué célula señala A? Indica su etapa de maduración y su linaje.",
+    "acceptedAnswers": [
+      "Metamielocito basófilo",
+      "Metamielocito basofílico",
+      "Metamielocito del linaje basófilo",
+      "Metamielocito de la serie basófila",
+      "Metamielocito de basófilo",
+      "Metamielocito de la serie basofílica"
+    ],
+    "explanation": "La lámina señala un metamielocito basófilo. En esta etapa se acentúa la escotadura nuclear. La abundante granulación basófila puede superponerse al núcleo y dificultar la lectura de todo su contorno.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      29,
+      30
+    ],
+    "topic": "Granulopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p06-f06",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 44.533,
+        "y": 56.461
+      }
+    ],
+    "id": "q028"
+  },
+  {
+    "question": "¿Qué célula señala A? Indica su etapa de maduración y su linaje.",
+    "acceptedAnswers": [
+      "Neutrófilo en banda",
+      "Neutrófilo en cayado",
+      "Neutrófilo baciliforme",
+      "Cayado neutrófilo",
+      "Banda neutrófila",
+      "Célula en banda neutrófila",
+      "Célula en cayado neutrófila",
+      "Neutrófilo en banda o cayado"
+    ],
+    "explanation": "La célula A corresponde a un neutrófilo en banda. El núcleo se curva en herradura y permanece continuo. Los lóbulos separados por hebras finas corresponden a la etapa segmentada posterior.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      29,
+      30
+    ],
+    "topic": "Granulopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p06-f07",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 43.064,
+        "y": 44.792
+      }
+    ],
+    "id": "q029"
+  },
+  {
+    "question": "¿Qué célula señala A? Indica su etapa de maduración y su linaje.",
+    "acceptedAnswers": [
+      "Eosinófilo en banda",
+      "Eosinófilo en cayado",
+      "Eosinófilo baciliforme",
+      "Cayado eosinófilo",
+      "Banda eosinófila",
+      "Célula en banda eosinófila",
+      "Célula en cayado eosinófila",
+      "Eosinófilo en banda o cayado"
+    ],
+    "explanation": "A muestra la forma en banda del linaje eosinófilo en la galería de la clase. Los gránulos rojizos orientan al linaje y el núcleo curvo y continuo orienta a la etapa previa a la segmentación.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      29,
+      30
+    ],
+    "topic": "Granulopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p06-f08",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 40.902,
+        "y": 52.974
+      }
+    ],
+    "id": "q030"
+  },
+  {
+    "question": "¿Qué célula indica A?",
+    "acceptedAnswers": [
+      "Mieloblasto",
+      "El mieloblasto",
+      "Un mieloblasto",
+      "Mieloblasto granulocítico",
+      "Blasto de la serie granulocítica"
+    ],
+    "explanation": "El mieloblasto es la primera célula morfológicamente reconocible de la serie granulocítica. Presenta un núcleo voluminoso y citoplasma basófilo con granulación poco evidente.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      28,
+      34
+    ],
+    "topic": "Granulopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p07-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 47.968,
+        "y": 54.183
+      }
+    ],
+    "id": "q031"
+  },
+  {
+    "question": "¿Qué célula indica A?",
+    "acceptedAnswers": [
+      "Promielocito",
+      "El promielocito",
+      "Un promielocito",
+      "Promielocito granulocítico"
+    ],
+    "explanation": "A indica un promielocito. En esta etapa aparecen los gránulos primarios azurófilos. La granulación específica que distingue los linajes granulocíticos comienza en el mielocito.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      28,
+      29,
+      34
+    ],
+    "topic": "Granulopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p07-f02",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 56.167,
+        "y": 65.127
+      }
+    ],
+    "id": "q032"
+  },
+  {
+    "question": "¿Qué célula corresponde a A en la identificación docente?",
+    "acceptedAnswers": [
+      "Monocito activado",
+      "Monocito",
+      "Un monocito activado",
+      "Monocito reactivo"
+    ],
+    "explanation": "La clave docente identifica A como monocito activado. Su abundante citoplasma pálido y el núcleo irregular ayudan a ubicarlo en la serie monocítica. El estado de activación corresponde a la clave de la preparación.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      31,
+      34
+    ],
+    "topic": "Monocitopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p07-f03",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 47.434,
+        "y": 18.713
+      }
+    ],
+    "id": "q033"
+  },
+  {
+    "question": "¿Qué célula indica A según su categoría de tamaño en esta preparación?",
+    "acceptedAnswers": [
+      "Linfocito mediano",
+      "Un linfocito mediano",
+      "Linfocito de tamaño mediano",
+      "Linfocito de tamaño intermedio",
+      "Linfocito intermedio"
+    ],
+    "explanation": "La lámina rotula la célula A como linfocito mediano. El núcleo redondeado y el reborde citoplasmático orientan a linfocito. La categoría de tamaño sigue la clave docente de esta preparación.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      32,
+      34
+    ],
+    "topic": "Linfopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p07-f03",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 41.394,
+        "y": 75.755
+      }
+    ],
+    "id": "q034"
+  },
+  {
+    "question": "¿Qué célula indica A?",
+    "acceptedAnswers": [
+      "Plasmocito",
+      "Célula plasmática",
+      "Célula plasma",
+      "Un plasmocito",
+      "Plasmacito"
+    ],
+    "explanation": "A señala un plasmocito. Su núcleo excéntrico y el citoplasma basófilo con una zona clara próxima al núcleo ayudan a distinguirlo de otros elementos de la preparación.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      32,
+      34
+    ],
+    "topic": "Linfopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p07-f04",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 44.986,
+        "y": 32.214
+      }
+    ],
+    "id": "q035"
+  },
+  {
+    "question": "¿Qué célula indica A?",
+    "acceptedAnswers": [
+      "Proeritroblasto",
+      "El proeritroblasto",
+      "Un proeritroblasto",
+      "Pronormoblasto",
+      "Rubriblasto"
+    ],
+    "explanation": "La galería identifica A como proeritroblasto. Es el primer precursor reconocible del linaje eritroide. Se caracteriza por su gran tamaño, su núcleo voluminoso y su citoplasma basófilo.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      22,
+      34
+    ],
+    "topic": "Eritropoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p07-f05",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 40.968,
+        "y": 54.929
+      }
+    ],
+    "id": "q036"
+  },
+  {
+    "question": "¿Qué célula indica A?",
+    "acceptedAnswers": [
+      "Eritroblasto basófilo",
+      "Eritroblasto basofílico",
+      "Normoblasto basófilo",
+      "Normoblasto basofílico",
+      "Eritroblasto basófilo temprano",
+      "Prorrubricito"
+    ],
+    "explanation": "A señala un eritroblasto basófilo. La gran cantidad de ribosomas libres explica el citoplasma azul intenso. Al acumular hemoglobina en la etapa siguiente, el citoplasma adquiere un tono mixto.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      22,
+      34
+    ],
+    "topic": "Eritropoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p07-f06",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 43.977,
+        "y": 63.585
+      }
+    ],
+    "id": "q037"
+  },
+  {
+    "question": "¿Qué célula indica A?",
+    "acceptedAnswers": [
+      "Megacariocito",
+      "Un megacariocito",
+      "Megacariocito maduro",
+      "Célula megacariocítica madura",
+      "Megacariocito formador de trombocitos"
+    ],
+    "explanation": "A señala un megacariocito, una célula medular de gran tamaño con abundante citoplasma y un núcleo lobulado poliploide. Su citoplasma da origen a las plaquetas.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      35,
+      37
+    ],
+    "topic": "Trombocitopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p08-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 34.066,
+        "y": 57.766
+      }
+    ],
+    "id": "q038"
+  },
+  {
+    "question": "¿Qué célula indica A?",
+    "acceptedAnswers": [
+      "Megacariocito",
+      "Un megacariocito",
+      "Megacariocito maduro",
+      "Célula megacariocítica madura",
+      "Megacariocito formador de trombocitos"
+    ],
+    "explanation": "A señala un megacariocito, una célula medular de gran tamaño con abundante citoplasma y un núcleo lobulado poliploide. Su citoplasma da origen a las plaquetas.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      35,
+      37
+    ],
+    "topic": "Trombocitopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p08-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 32.484,
+        "y": 85.47
+      }
+    ],
+    "id": "q039"
+  },
+  {
+    "question": "¿Qué célula indica A?",
+    "acceptedAnswers": [
+      "Megacariocito",
+      "Un megacariocito",
+      "Megacariocito maduro",
+      "Célula megacariocítica madura",
+      "Megacariocito formador de trombocitos"
+    ],
+    "explanation": "A señala un megacariocito, una célula medular de gran tamaño con abundante citoplasma y un núcleo lobulado poliploide. Su citoplasma da origen a las plaquetas.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      35,
+      37
+    ],
+    "topic": "Trombocitopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p08-f02",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 40.483,
+        "y": 42.358
+      }
+    ],
+    "id": "q040"
+  },
+  {
+    "question": "¿Qué remanente de la serie plaquetaria indica A en esta preparación?",
+    "acceptedAnswers": [
+      "Núcleo desnudo",
+      "Núcleo desnudo del megacariocito",
+      "Núcleo residual",
+      "Núcleo residual del megacariocito",
+      "Núcleo libre de megacariocito",
+      "Núcleo megacariocítico desnudo"
+    ],
+    "explanation": "La clave de la preparación señala un núcleo desnudo. En la secuencia de la clase, corresponde al núcleo residual que puede quedar cuando el megacariocito cede gran parte de su citoplasma para la formación de plaquetas.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      35,
+      37
+    ],
+    "topic": "Trombocitopoyesis",
+    "subtopic": "Reconocimiento de un remanente",
+    "figureId": "p08-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 94.167,
+        "y": 48.608
+      }
+    ],
+    "id": "q041"
+  },
+  {
+    "question": "¿Qué estructura vascular indica A?",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Sinusoide",
+      "Capilar sinusoidal",
+      "Sinusoide medular",
+      "Sinusoide de médula ósea",
+      "Capilar sinusoidal medular",
+      "Luz de un sinusoide",
+      "Luz del capilar sinusoide",
+      "Luz del sinusoide medular"
+    ],
+    "explanation": "A indica un capilar sinusoide, un vaso de la médula ósea. Su luz contiene elementos sanguíneos y queda rodeada por las células del compartimento hematopoyético.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      37,
+      43,
+      44
+    ],
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento vascular",
+    "figureId": "p08-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 9.048,
+        "y": 47.729
+      }
+    ],
+    "id": "q042"
+  },
+  {
+    "question": "¿Qué estructura vascular indica A?",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Sinusoide",
+      "Capilar sinusoidal",
+      "Sinusoide medular",
+      "Sinusoide de médula ósea",
+      "Capilar sinusoidal medular",
+      "Luz de un sinusoide",
+      "Luz del capilar sinusoide",
+      "Luz del sinusoide medular"
+    ],
+    "explanation": "A indica un capilar sinusoide, un vaso de la médula ósea. Su luz contiene elementos sanguíneos y queda rodeada por las células del compartimento hematopoyético.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      37,
+      43,
+      44
+    ],
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento vascular",
+    "figureId": "p08-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 54.523,
+        "y": 46.144
+      }
+    ],
+    "id": "q043"
+  },
+  {
+    "question": "¿Qué estructura vascular indica A?",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Sinusoide",
+      "Capilar sinusoidal",
+      "Sinusoide medular",
+      "Sinusoide de médula ósea",
+      "Capilar sinusoidal medular",
+      "Luz de un sinusoide",
+      "Luz del capilar sinusoide",
+      "Luz del sinusoide medular"
+    ],
+    "explanation": "A indica un capilar sinusoide, un vaso de la médula ósea. Su luz contiene elementos sanguíneos y queda rodeada por las células del compartimento hematopoyético.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      37,
+      43,
+      44
+    ],
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento vascular",
+    "figureId": "p08-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 77.963,
+        "y": 96.094
+      }
+    ],
+    "id": "q044"
+  },
+  {
+    "question": "¿Qué célula indica A?",
+    "acceptedAnswers": [
+      "Adipocito unilocular",
+      "Adipocito",
+      "Adipocito univacuolar",
+      "Adipocito blanco",
+      "Célula adiposa unilocular",
+      "Célula grasa unilocular",
+      "Adipocito de una sola gota lipídica"
+    ],
+    "explanation": "A señala un adipocito unilocular. La gota lipídica única ocupa casi todo su perfil. Al extraerse la grasa durante el procesamiento, deja un espacio de aspecto claro.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      37,
+      43,
+      46
+    ],
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p08-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 73.669,
+        "y": 63.065
+      }
+    ],
+    "id": "q045"
+  },
+  {
+    "question": "¿Qué célula indica A?",
+    "acceptedAnswers": [
+      "Megacariocito",
+      "Un megacariocito",
+      "Megacariocito maduro",
+      "Célula megacariocítica madura",
+      "Megacariocito formador de trombocitos"
+    ],
+    "explanation": "A señala un megacariocito, una célula medular de gran tamaño con abundante citoplasma y un núcleo lobulado poliploide. Su citoplasma da origen a las plaquetas.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      35,
+      38
+    ],
+    "topic": "Trombocitopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p09-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 62.683,
+        "y": 65.903
+      }
+    ],
+    "id": "q046"
+  },
+  {
+    "question": "¿Qué célula indica A?",
+    "acceptedAnswers": [
+      "Megacariocitoblasto",
+      "Megacarioblasto",
+      "Megacariocito blasto",
+      "Blasto megacariocítico",
+      "Blasto de la serie megacariocítica"
+    ],
+    "explanation": "La lámina identifica A como megacariocitoblasto o megacarioblasto, un precursor temprano de la serie megacariocítica. La endomitosis aumenta su contenido de ADN mientras avanza la maduración.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      35,
+      38
+    ],
+    "topic": "Trombocitopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p09-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 28.795,
+        "y": 48.122
+      }
+    ],
+    "id": "q047"
+  },
+  {
+    "question": "¿Qué célula indica A?",
+    "acceptedAnswers": [
+      "Promegacariocito",
+      "Un promegacariocito",
+      "El promegacariocito",
+      "Promegacariocito poliploide",
+      "Megacariocito inmaduro en fase de promegacariocito"
+    ],
+    "explanation": "A se identifica como promegacariocito en la clave de la preparación. Es la etapa intermedia entre el megacarioblasto y el megacariocito maduro. Su núcleo poliploide adquiere un contorno irregular.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      35,
+      38
+    ],
+    "topic": "Trombocitopoyesis",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p09-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 20.75,
+        "y": 28.597
+      }
+    ],
+    "id": "q048"
+  },
+  {
+    "question": "¿Qué estructura vascular indica A?",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Sinusoide",
+      "Capilar sinusoidal",
+      "Sinusoide medular",
+      "Sinusoide de médula ósea",
+      "Capilar sinusoidal medular",
+      "Luz de un sinusoide",
+      "Luz del capilar sinusoide",
+      "Luz del sinusoide medular"
+    ],
+    "explanation": "A indica un capilar sinusoide, un vaso de la médula ósea. Su luz contiene elementos sanguíneos y queda rodeada por las células del compartimento hematopoyético.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      38,
+      43,
+      44
+    ],
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento vascular",
+    "figureId": "p09-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 58.133,
+        "y": 11.835
+      }
+    ],
+    "id": "q049"
+  },
+  {
+    "question": "¿Qué estructura vascular indica A?",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Sinusoide",
+      "Capilar sinusoidal",
+      "Sinusoide medular",
+      "Sinusoide de médula ósea",
+      "Capilar sinusoidal medular",
+      "Luz de un sinusoide",
+      "Luz del capilar sinusoide",
+      "Luz del sinusoide medular"
+    ],
+    "explanation": "A indica un capilar sinusoide, un vaso de la médula ósea. Su luz contiene elementos sanguíneos y queda rodeada por las células del compartimento hematopoyético.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      38,
+      43,
+      44
+    ],
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento vascular",
+    "figureId": "p09-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 75.234,
+        "y": 44.862
+      }
+    ],
+    "id": "q050"
+  },
+  {
+    "question": "¿Qué estructura vascular indica A?",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Sinusoide",
+      "Capilar sinusoidal",
+      "Sinusoide medular",
+      "Sinusoide de médula ósea",
+      "Capilar sinusoidal medular",
+      "Luz de un sinusoide",
+      "Luz del capilar sinusoide",
+      "Luz del sinusoide medular"
+    ],
+    "explanation": "A indica un capilar sinusoide, un vaso de la médula ósea. Su luz contiene elementos sanguíneos y queda rodeada por las células del compartimento hematopoyético.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      38,
+      43,
+      44
+    ],
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento vascular",
+    "figureId": "p09-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 73.066,
+        "y": 74.309
+      }
+    ],
+    "id": "q051"
+  },
+  {
+    "question": "¿Qué célula indica A?",
+    "acceptedAnswers": [
+      "Adipocito unilocular",
+      "Adipocito",
+      "Adipocito univacuolar",
+      "Adipocito blanco",
+      "Célula adiposa unilocular",
+      "Célula grasa unilocular",
+      "Adipocito de una sola gota lipídica"
+    ],
+    "explanation": "A señala un adipocito unilocular. La gota lipídica única ocupa casi todo su perfil. Al extraerse la grasa durante el procesamiento, deja un espacio de aspecto claro.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      38,
+      43,
+      46
+    ],
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento celular",
+    "figureId": "p09-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 82.622,
+        "y": 20.556
+      }
+    ],
+    "id": "q052"
+  },
+  {
+    "figureId": "p10-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 37.981,
+        "y": 37.269
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Trombocitopoyesis",
+    "subtopic": "Etapa de maduración",
+    "question": "¿En qué etapa de maduración está la célula de gran tamaño señalada con A?",
+    "acceptedAnswers": [
+      "Promegacariocito",
+      "Promegacariocito de médula ósea"
+    ],
+    "explanation": "La pauta asigna esta célula a la etapa de promegacariocito. Durante esa etapa aumenta el tamaño celular y el núcleo poliploide adquiere un contorno irregular. La forma del núcleo se interpreta junto con el conjunto del campo.",
+    "sourcePages": [
+      39,
+      35
+    ],
+    "id": "q053"
+  },
+  {
+    "figureId": "p10-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 45.381,
+        "y": 53.067
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Trombocitopoyesis",
+    "subtopic": "Interacción celular en el borde de la célula superior",
+    "question": "¿Qué fenómeno se ilustra con la pequeña célula señalada en el borde de la célula grande superior?",
+    "acceptedAnswers": [
+      "Emperipolesis",
+      "Proceso de emperipolesis",
+      "Fenómeno de emperipolesis"
+    ],
+    "explanation": "La pauta ilustra emperipolesis con una célula pequeña de contorno conservado que aparenta estar contenida en el citoplasma de otra. La clase usa el término para describir el desplazamiento de una célula dentro de otra con su morfología conservada.",
+    "sourcePages": [
+      39,
+      36
+    ],
+    "id": "q054"
+  },
+  {
+    "figureId": "p10-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 44.993,
+        "y": 68.901
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Trombocitopoyesis",
+    "subtopic": "Interacción celular en el borde de la célula inferior",
+    "question": "La marca A señala una inclusión junto al borde de la célula grande inferior. ¿Qué proceso representa en este campo de diagnóstico?",
+    "acceptedAnswers": [
+      "Emperipolesis",
+      "Proceso de emperipolesis",
+      "Fenómeno de emperipolesis"
+    ],
+    "explanation": "La pauta señala un segundo ejemplo de emperipolesis junto al borde de una célula de la serie megacariocítica. En el proceso, la célula que se desplaza dentro de la otra conserva su integridad. La posición aparente en el corte orienta la lectura del ejemplo.",
+    "sourcePages": [
+      39,
+      36
+    ],
+    "id": "q055"
+  },
+  {
+    "figureId": "p10-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 75.959,
+        "y": 32.508
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Espacio claro en el corte medular",
+    "question": "¿Qué tipo celular corresponde al perfil amplio y claro donde está la marca A?",
+    "acceptedAnswers": [
+      "Adipocito unilocular",
+      "Célula adiposa unilocular",
+      "Adipocito blanco",
+      "Célula adiposa blanca",
+      "Adipocito de grasa blanca"
+    ],
+    "explanation": "El adipocito unilocular contiene una gran gota de lípido. El procesamiento histológico extrae su contenido y deja un espacio claro redondeado en el corte medular.",
+    "sourcePages": [
+      43,
+      39,
+      46
+    ],
+    "id": "q056"
+  },
+  {
+    "figureId": "p10-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 79.225,
+        "y": 66.942
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Eritropoyesis",
+    "subtopic": "Etapa nucleada final",
+    "question": "¿Qué etapa de la serie eritroide corresponde a la célula pequeña indicada por A?",
+    "acceptedAnswers": [
+      "Eritroblasto ortocromático",
+      "Eritroblasto ortocromatófilo",
+      "Normoblasto ortocromático",
+      "Normoblasto",
+      "Eritroblasto acidófilo"
+    ],
+    "explanation": "La pauta identifica el eritroblasto ortocromático por la condensación de su núcleo y el tono rosado del citoplasma. Es la última etapa nucleada antes de dar origen a un reticulocito.",
+    "sourcePages": [
+      22,
+      23,
+      39
+    ],
+    "id": "q057"
+  },
+  {
+    "figureId": "p11-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 68.524,
+        "y": 88.842
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Trombocitopoyesis",
+    "subtopic": "Identificación de célula gigante medular",
+    "question": "¿Cómo se llama la célula voluminosa de la parte inferior derecha señalada con A?",
+    "acceptedAnswers": [
+      "Megacariocito",
+      "Megacariocito maduro"
+    ],
+    "explanation": "El megacariocito se distingue por su tamaño y su amplio citoplasma. Su núcleo, poliploide y multilobulado, puede aparecer irregular según el plano del corte.",
+    "sourcePages": [
+      35,
+      37
+    ],
+    "id": "q058"
+  },
+  {
+    "figureId": "p11-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 16.232,
+        "y": 7.678
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Vaso de la parte superior izquierda",
+    "question": "¿Qué tipo de vaso corresponde a la zona marcada por A cerca del borde superior del corte?",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Sinusoide medular",
+      "Capilar sinusoidal",
+      "Sinusoide de la médula ósea",
+      "Sinusoide",
+      "Capilar sinusoide medular",
+      "Sinusoide sanguíneo"
+    ],
+    "explanation": "A señala un segmento de sinusoide medular. Los perfiles con eritrocitos concentrados en una luz delimitada permiten localizar estos vasos en el corte.",
+    "sourcePages": [
+      43,
+      44
+    ],
+    "id": "q059"
+  },
+  {
+    "figureId": "p11-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 14.28,
+        "y": 59.285
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Vaso ancho de la mitad izquierda",
+    "question": "En la mitad izquierda, A cae sobre un espacio ancho lleno de eritrocitos. ¿Cómo se clasifica el vaso que contiene ese espacio?",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Sinusoide medular",
+      "Capilar sinusoidal",
+      "Sinusoide de la médula ósea",
+      "Sinusoide",
+      "Capilar sinusoide medular",
+      "Sinusoide sanguíneo"
+    ],
+    "explanation": "La marca está en la luz de un capilar sinusoide. En la médula, la luz de estos vasos puede verse ancha o irregular y se relaciona con el estroma hematopoyético que la rodea.",
+    "sourcePages": [
+      44,
+      45
+    ],
+    "id": "q060"
+  },
+  {
+    "figureId": "p11-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 84.808,
+        "y": 49.783
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Vaso de la mitad derecha",
+    "question": "¿Qué vaso atraviesa el campo medular en la mitad derecha, junto a la marca A?",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Sinusoide medular",
+      "Capilar sinusoidal",
+      "Sinusoide de la médula ósea",
+      "Sinusoide",
+      "Capilar sinusoide medular",
+      "Sinusoide sanguíneo"
+    ],
+    "explanation": "El perfil rosado de la mitad derecha corresponde a otro capilar sinusoide medular. La presencia de eritrocitos en su luz permite seguir su trayecto entre los precursores nucleados de la médula.",
+    "sourcePages": [
+      43,
+      44
+    ],
+    "id": "q061"
+  },
+  {
+    "figureId": "p11-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 30.571,
+        "y": 86.621
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Identificación de célula clara inferior",
+    "question": "¿Qué célula ocupa el espacio ovalado claro de la parte inferior del campo señalado con A?",
+    "acceptedAnswers": [
+      "Adipocito unilocular",
+      "Célula adiposa unilocular",
+      "Adipocito blanco",
+      "Célula adiposa blanca",
+      "Adipocito de grasa blanca"
+    ],
+    "explanation": "El espacio ovalado resulta de la extracción de la gota lipídica única de un adipocito unilocular. El citoplasma queda reducido a un borde muy fino alrededor del espacio claro.",
+    "sourcePages": [
+      43,
+      46
+    ],
+    "id": "q062"
+  },
+  {
+    "figureId": "p11-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 51.757,
+        "y": 32.74
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Granulopoyesis",
+    "subtopic": "Reconocimiento de etapa eosinófila",
+    "question": "¿En qué etapa de maduración específica se clasifica el precursor granulocítico señalado en A?",
+    "acceptedAnswers": [
+      "Metamielocito eosinófilo",
+      "Metamielocito eosinofílico",
+      "Metamielocito del linaje eosinófilo",
+      "Metamielocito de eosinófilo"
+    ],
+    "explanation": "La pauta clasifica la célula señalada como metamielocito eosinófilo. En esta etapa se acentúa la escotadura nuclear y predominan los gránulos específicos del linaje. El frotis de la clase permite comparar esos rasgos con mayor detalle.",
+    "sourcePages": [
+      29,
+      30
+    ],
+    "id": "q063"
+  },
+  {
+    "figureId": "p12-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 54.308,
+        "y": 39.254
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Eritropoyesis",
+    "subtopic": "Organización del grupo celular",
+    "question": "La marca A indica un grupo completo de células en el campo general. ¿Cómo se llama este conjunto?",
+    "acceptedAnswers": [
+      "Colonia eritroide",
+      "Islote eritroblástico",
+      "Islote eritroide",
+      "Colonia eritroblástica",
+      "Islote eritroblástico medular",
+      "Colonia eritroide medular"
+    ],
+    "explanation": "En el campo general se distingue una agrupación de precursores de la serie roja. Forma una colonia eritroide o islote eritroblástico con un macrófago central rodeado de eritroblastos.",
+    "sourcePages": [
+      25,
+      26
+    ],
+    "id": "q064"
+  },
+  {
+    "figureId": "p12-f02",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 26.418,
+        "y": 58.356
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Eritropoyesis",
+    "subtopic": "Células periféricas del grupo",
+    "question": "En el acercamiento, ¿cómo se llaman las células pequeñas que rodean a la célula central en el sector indicado por A?",
+    "acceptedAnswers": [
+      "Eritroblastos",
+      "Eritroblasto",
+      "Células eritroblásticas",
+      "Célula eritroblástica"
+    ],
+    "explanation": "Los eritroblastos rodean al macrófago de la colonia eritroide y completan su maduración en ese entorno. La marca señala la población periférica en conjunto.",
+    "sourcePages": [
+      25,
+      22
+    ],
+    "id": "q065"
+  },
+  {
+    "figureId": "p12-f02",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 49.997,
+        "y": 50.0
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Eritropoyesis",
+    "subtopic": "Célula central de la colonia",
+    "question": "¿Qué célula ocupa el centro del grupo ampliado, donde está la marca A?",
+    "acceptedAnswers": [
+      "Macrófago",
+      "Macrófago central",
+      "Macrófago de la colonia eritroide",
+      "Macrófago del islote eritroblástico",
+      "Macrófago central del islote eritroide"
+    ],
+    "explanation": "El macrófago central proporciona soporte a los eritroblastos y participa en el aporte de hierro. También retira los núcleos expulsados durante la maduración eritroide.",
+    "sourcePages": [
+      25
+    ],
+    "id": "q066"
+  },
+  {
+    "figureId": "p13-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 59.161,
+        "y": 40.395
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Vaso de la zona superior",
+    "question": "¿Qué estructura vascular corresponde al perfil rosado señalado con A en la parte superior del campo?",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Sinusoide medular",
+      "Capilar sinusoidal",
+      "Sinusoide de la médula ósea",
+      "Sinusoide",
+      "Capilar sinusoide medular",
+      "Sinusoide sanguíneo"
+    ],
+    "explanation": "El perfil rosado es un sinusoide medular visto en corte. Su luz contiene eritrocitos y su pared presenta un endotelio plano.",
+    "sourcePages": [
+      43,
+      44
+    ],
+    "id": "q067"
+  },
+  {
+    "figureId": "p13-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 29.157,
+        "y": 66.098
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Vaso alargado de la zona centroizquierda",
+    "question": "¿Cómo se clasifica el vaso alargado marcado con A en la mitad izquierda del corte?",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Sinusoide medular",
+      "Capilar sinusoidal",
+      "Sinusoide de la médula ósea",
+      "Sinusoide",
+      "Capilar sinusoide medular",
+      "Sinusoide sanguíneo"
+    ],
+    "explanation": "La marca se encuentra dentro de un sinusoide medular seccionado longitudinalmente. Su luz puede seguirse por los numerosos eritrocitos y por el límite que forma su pared con el tejido medular.",
+    "sourcePages": [
+      43,
+      44
+    ],
+    "id": "q068"
+  },
+  {
+    "figureId": "p13-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 94.089,
+        "y": 73.052
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Vaso próximo al borde derecho",
+    "question": "Identifica el tipo de vaso señalado junto al borde derecho del campo.",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Sinusoide medular",
+      "Capilar sinusoidal",
+      "Sinusoide de la médula ósea",
+      "Sinusoide",
+      "Capilar sinusoide medular",
+      "Sinusoide sanguíneo"
+    ],
+    "explanation": "El perfil señalado junto al borde es otro sinusoide del corte medular. En una vista parcial del vaso se reconoce la luz llena de eritrocitos y delimitada por las células que la rodean.",
+    "sourcePages": [
+      43,
+      44
+    ],
+    "id": "q069"
+  },
+  {
+    "figureId": "p13-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 66.089,
+        "y": 30.768
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Célula del revestimiento interno",
+    "question": "¿Qué tipo celular corresponde al elemento aplanado señalado con A en contacto con la luz del perfil vascular superior?",
+    "acceptedAnswers": [
+      "Célula endotelial",
+      "Endoteliocito",
+      "Célula del endotelio",
+      "Célula endotelial del sinusoide",
+      "Endotelio"
+    ],
+    "explanation": "La pauta señala una célula endotelial. Las células endoteliales son aplanadas y revisten el lado luminal de los sinusoides. El curso de la pared ayuda a ubicar el núcleo señalado.",
+    "sourcePages": [
+      44,
+      46
+    ],
+    "id": "q070"
+  },
+  {
+    "figureId": "p13-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 26.647,
+        "y": 61.747
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Célula de la cubierta externa",
+    "question": "¿Qué tipo celular se señala con A en la cubierta externa del vaso alargado?",
+    "acceptedAnswers": [
+      "Célula adventicial",
+      "Célula adventicial del sinusoide",
+      "Célula adventicial perisinusoidal",
+      "Célula adventicia",
+      "Célula adventicia del sinusoide"
+    ],
+    "explanation": "La pauta ubica la célula marcada en la cubierta adventicial del sinusoide. La clase distingue esta población en la superficie externa del vaso y el endotelio que reviste la luz.",
+    "sourcePages": [
+      44,
+      46
+    ],
+    "id": "q071"
+  },
+  {
+    "figureId": "p14-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 52.474,
+        "y": 15.622
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Trombocitopoyesis",
+    "subtopic": "Célula gigante de la parte superior",
+    "question": "Identifica la célula grande señalada con A cerca del borde superior de la micrografía.",
+    "acceptedAnswers": [
+      "Megacariocito",
+      "Megacariocito maduro"
+    ],
+    "explanation": "El megacariocito marcado presenta un volumen muy superior al de sus vecinos. Su abundante citoplasma y sus lóbulos nucleares agrupados ayudan a reconocerlo en el corte.",
+    "sourcePages": [
+      35,
+      37
+    ],
+    "id": "q072"
+  },
+  {
+    "figureId": "p14-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 11.859,
+        "y": 35.778
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Vaso de la izquierda",
+    "question": "¿Qué tipo de vaso ocupa la región rosada de la izquierda indicada con A?",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Sinusoide medular",
+      "Capilar sinusoidal",
+      "Sinusoide de la médula ósea",
+      "Sinusoide",
+      "Capilar sinusoide medular",
+      "Sinusoide sanguíneo"
+    ],
+    "explanation": "A indica el interior de un sinusoide medular con abundantes eritrocitos. El contraste entre la luz rosada y los núcleos densos de los precursores circundantes ayuda a delimitarlo.",
+    "sourcePages": [
+      43,
+      44
+    ],
+    "id": "q073"
+  },
+  {
+    "figureId": "p14-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 40.189,
+        "y": 65.499
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Vaso de la zona central inferior",
+    "question": "¿Cómo se llama el vaso con luz irregular marcado en la parte central e inferior del corte?",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Sinusoide medular",
+      "Capilar sinusoidal",
+      "Sinusoide de la médula ósea",
+      "Sinusoide",
+      "Capilar sinusoide medular",
+      "Sinusoide sanguíneo"
+    ],
+    "explanation": "En la región central e inferior, la pauta señala otro capilar sinusoide. Su luz con eritrocitos puede tomar formas distintas según su trayecto y el plano de corte.",
+    "sourcePages": [
+      43,
+      44
+    ],
+    "id": "q074"
+  },
+  {
+    "figureId": "p14-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 29.999,
+        "y": 64.181
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Célula adyacente a la luz central",
+    "question": "¿Qué célula se señala con A justo en el borde de la luz del vaso central?",
+    "acceptedAnswers": [
+      "Célula endotelial",
+      "Endoteliocito",
+      "Célula del endotelio",
+      "Célula endotelial del sinusoide",
+      "Endotelio"
+    ],
+    "explanation": "La célula endotelial integra el revestimiento de la luz del sinusoide. La pauta la identifica siguiendo el núcleo aplanado a lo largo del contorno vascular.",
+    "sourcePages": [
+      44,
+      46
+    ],
+    "id": "q075"
+  },
+  {
+    "figureId": "p14-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 91.028,
+        "y": 82.19
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Célula clara de la parte inferior derecha",
+    "question": "¿Qué tipo celular corresponde al perfil redondeado claro del ángulo inferior derecho?",
+    "acceptedAnswers": [
+      "Adipocito unilocular",
+      "Célula adiposa unilocular",
+      "Adipocito blanco",
+      "Célula adiposa blanca",
+      "Adipocito de grasa blanca"
+    ],
+    "explanation": "El perfil corresponde a un adipocito unilocular. La gota lipídica que ocupa gran parte de la célula deja un espacio claro al preparar el tejido para observarlo al microscopio.",
+    "sourcePages": [
+      43,
+      46
+    ],
+    "id": "q076"
+  },
+  {
+    "figureId": "p14-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 55.414,
+        "y": 21.566
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Clasificación general de célula estromal superior",
+    "question": "Según la pauta, ¿a qué población celular pertenece el elemento señalado junto a la célula gigante de la parte superior?",
+    "acceptedAnswers": [
+      "Célula estromal",
+      "Célula del estroma",
+      "Célula del estroma medular",
+      "Célula estromal medular",
+      "Célula estromal de la médula ósea"
+    ],
+    "explanation": "La pauta clasifica ese elemento como una célula estromal. Estas células forman parte del entorno de soporte de la médula. El señalamiento corresponde a la población de estroma en general.",
+    "sourcePages": [
+      43,
+      46
+    ],
+    "id": "q077"
+  },
+  {
+    "figureId": "p14-f01",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 67.725,
+        "y": 63.867
+      }
+    ],
+    "sourceId": "hemato14",
+    "topic": "Médula ósea",
+    "subtopic": "Clasificación general de célula estromal central derecha",
+    "question": "¿A qué población medular pertenece, según la pauta, el elemento indicado en el sector central derecho?",
+    "acceptedAnswers": [
+      "Célula estromal",
+      "Célula del estroma",
+      "Célula del estroma medular",
+      "Célula estromal medular",
+      "Célula estromal de la médula ósea"
+    ],
+    "explanation": "El segundo señalamiento identifica una célula del estroma medular. El estroma comprende varias poblaciones de soporte. En este corte la pauta pide la categoría general de la célula marcada.",
+    "sourcePages": [
+      43,
+      46
+    ],
+    "id": "q078"
+  },
+  {
+    "figureId": "p15-f01",
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento en corte",
+    "question": "Identifique la célula señalada con A.",
+    "acceptedAnswers": [
+      "Megacariocito",
+      "Megacariocito maduro",
+      "Megacariocito poliploide",
+      "Célula megacariocítica madura"
+    ],
+    "explanation": "La célula es grande en relación con sus vecinas y tiene un núcleo multilobulado y abundante citoplasma. Estas características son propias del megacariocito, que da origen a las plaquetas.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      35
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 42.86,
+        "y": 44.1
+      }
+    ],
+    "id": "q079"
+  },
+  {
+    "figureId": "p15-f01",
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento en corte",
+    "question": "Identifique la estructura señalada con A.",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Sinusoide",
+      "Sinusoide medular",
+      "Capilar sinusoidal",
+      "Capilar sinusoide medular",
+      "Luz de capilar sinusoide",
+      "Luz del capilar sinusoide",
+      "Luz del sinusoide"
+    ],
+    "explanation": "A cae en la luz de un capilar sinusoide medular. El perfil es irregular y se distinguen eritrocitos en su interior. La pared del sinusoide está revestida por endotelio plano.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      43,
+      44
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 7.141,
+        "y": 21.087
+      }
+    ],
+    "id": "q080"
+  },
+  {
+    "figureId": "p15-f01",
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento en corte",
+    "question": "Identifique la estructura señalada con A.",
+    "acceptedAnswers": [
+      "Capilar sinusoide",
+      "Sinusoide",
+      "Sinusoide medular",
+      "Capilar sinusoidal",
+      "Capilar sinusoide medular",
+      "Luz de capilar sinusoide",
+      "Luz del capilar sinusoide",
+      "Luz del sinusoide"
+    ],
+    "explanation": "La pauta señala el tramo claro de un perfil vascular que se continúa con una luz irregular con eritrocitos. Corresponde a un capilar sinusoide de la médula ósea.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      43,
+      44
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 41.78,
+        "y": 62.284
+      }
+    ],
+    "id": "q081"
+  },
+  {
+    "figureId": "p15-f01",
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento en corte",
+    "question": "Identifique la célula señalada con A.",
+    "acceptedAnswers": [
+      "Célula endotelial",
+      "Célula endotelial del sinusoide",
+      "Célula endotelial del capilar sinusoide",
+      "Endoteliocito",
+      "Endotelio",
+      "Endotelio sinusoidal"
+    ],
+    "explanation": "La célula aplanada en A se encuentra en el borde de la luz del sinusoide. Las células endoteliales forman el revestimiento plano simple de esta cara del vaso.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      44,
+      46
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 61.027,
+        "y": 59.763
+      }
+    ],
+    "id": "q082"
+  },
+  {
+    "figureId": "p15-f01",
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento en corte",
+    "question": "Identifique la célula señalada con A.",
+    "acceptedAnswers": [
+      "Célula adventicial",
+      "Célula de la adventicia",
+      "Célula adventicial del sinusoide",
+      "Célula adventicial perisinusoidal",
+      "Célula adventicia"
+    ],
+    "explanation": "La pauta identifica una célula adventicial en el lado externo de la pared del sinusoide. En este corte, su posición respecto de la luz y el endotelio orienta la identificación.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      44,
+      46
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 44.291,
+        "y": 83.156
+      }
+    ],
+    "id": "q083"
+  },
+  {
+    "figureId": "p15-f01",
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento en corte",
+    "question": "Identifique la célula señalada con A.",
+    "acceptedAnswers": [
+      "Adipocito unilocular",
+      "Adipocito blanco",
+      "Adipocito",
+      "Adipocito univacuolar",
+      "Célula adiposa unilocular",
+      "Célula grasa unilocular",
+      "Célula adiposa blanca"
+    ],
+    "explanation": "El adipocito unilocular presenta una sola gran gota lipídica. Durante la preparación habitual se extrae la grasa y queda un perfil claro y redondeado, delimitado por un reborde delgado.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      43,
+      46
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 77.065,
+        "y": 63.794
+      }
+    ],
+    "id": "q084"
+  },
+  {
+    "figureId": "p15-f01",
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento en corte",
+    "question": "Identifique la célula señalada con A.",
+    "acceptedAnswers": [
+      "Adipocito unilocular",
+      "Adipocito blanco",
+      "Adipocito",
+      "Adipocito univacuolar",
+      "Célula adiposa unilocular",
+      "Célula grasa unilocular",
+      "Célula adiposa blanca"
+    ],
+    "explanation": "El espacio claro corresponde al interior de un adipocito unilocular. La gran gota de lípido desplaza el citoplasma y el núcleo hacia la periferia de la célula.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      43,
+      46
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 8.021,
+        "y": 64.776
+      }
+    ],
+    "id": "q085"
+  },
+  {
+    "figureId": "p16-f01",
+    "topic": "Tejido óseo",
+    "subtopic": "Reconocimiento en corte fetal",
+    "question": "Identifique la célula señalada con A.",
+    "acceptedAnswers": [
+      "Osteocito",
+      "Osteocito en una laguna",
+      "Osteocito en una laguna ósea",
+      "Osteocito en un osteoplasto"
+    ],
+    "explanation": "A señala un osteocito en una laguna dentro de la matriz ósea. El osteocito deriva de un osteoblasto que quedó rodeado por la matriz durante la formación del hueso.",
+    "sourceId": "histo",
+    "sourcePages": [
+      27,
+      28
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 78.005,
+        "y": 37.185
+      }
+    ],
+    "id": "q086"
+  },
+  {
+    "figureId": "p16-f01",
+    "topic": "Tejido óseo",
+    "subtopic": "Reconocimiento en corte fetal",
+    "question": "Identifique la célula señalada con A.",
+    "acceptedAnswers": [
+      "Osteoblasto",
+      "Osteoblasto activo",
+      "Célula osteoblástica",
+      "Osteoblasto formador de hueso"
+    ],
+    "explanation": "La célula marcada forma parte de una hilera de células cúbicas sobre la superficie del hueso en formación. Los osteoblastos de esa hilera sintetizan la matriz orgánica ósea.",
+    "sourceId": "histo",
+    "sourcePages": [
+      24
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 62.265,
+        "y": 63.747
+      }
+    ],
+    "id": "q087"
+  },
+  {
+    "figureId": "p16-f01",
+    "topic": "Tejido óseo",
+    "subtopic": "Reconocimiento en corte fetal",
+    "question": "Identifique la célula señalada con A.",
+    "acceptedAnswers": [
+      "Osteoclasto",
+      "Osteoclasto multinucleado",
+      "Osteoclasto maduro",
+      "Célula osteoclástica"
+    ],
+    "explanation": "La célula de gran tamaño adosada a la superficie de la trabécula corresponde a un osteoclasto. Los osteoclastos son multinucleados y degradan la matriz durante la resorción ósea.",
+    "sourceId": "histo",
+    "sourcePages": [
+      29
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 59.607,
+        "y": 30.57
+      }
+    ],
+    "id": "q088"
+  },
+  {
+    "figureId": "p16-f01",
+    "topic": "Tejido óseo",
+    "subtopic": "Reconocimiento en corte fetal",
+    "question": "Identifique la estructura señalada con A.",
+    "acceptedAnswers": [
+      "Endostio",
+      "Endósteo",
+      "Revestimiento endosteal",
+      "Revestimiento del endostio",
+      "Capa endosteal"
+    ],
+    "explanation": "La marca señala el revestimiento conjuntivo delgado en la cara de la trabécula que mira al espacio medular. Este revestimiento de las superficies internas del hueso se llama endostio.",
+    "sourceId": "histo",
+    "sourcePages": [
+      21,
+      36
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 17.944,
+        "y": 60.42
+      }
+    ],
+    "id": "q089"
+  },
+  {
+    "figureId": "p17-f01",
+    "topic": "Linfopoyesis",
+    "subtopic": "Reconocimiento con inmunohistoquímica",
+    "question": "En este corte de médula ósea con inmunohistoquímica para CD3 y azul de metileno, identifique el tipo de célula señalado con A.",
+    "acceptedAnswers": [
+      "Linfocito T",
+      "Linfocitos T",
+      "Linfocito T CD3 positivo",
+      "Linfocito T CD3+",
+      "Linfocito CD3 positivo",
+      "Linfocito CD3+",
+      "Célula T"
+    ],
+    "explanation": "La pauta identifica un linfocito T en la célula señalada con inmunorreactividad para CD3. El marcador permite orientar el linaje en este contexto. La forma y la contratinción por sí solas no permiten separar un linfocito T de uno B.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      15,
+      32
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 45.382,
+        "y": 30.834
+      }
+    ],
+    "id": "q090"
+  },
+  {
+    "figureId": "p17-f01",
+    "topic": "Linfopoyesis",
+    "subtopic": "Reconocimiento con inmunohistoquímica",
+    "question": "En este corte de médula ósea con inmunohistoquímica para CD3 y azul de metileno, identifique el tipo de célula señalado con A.",
+    "acceptedAnswers": [
+      "Linfocito T",
+      "Linfocitos T",
+      "Linfocito T CD3 positivo",
+      "Linfocito T CD3+",
+      "Linfocito CD3 positivo",
+      "Linfocito CD3+",
+      "Célula T"
+    ],
+    "explanation": "La célula marcada se interpreta en la pauta como un linfocito T por la reacción frente a CD3. El diagnóstico del linaje se apoya en el marcador de la preparación, sin precisar un subtipo de linfocito T.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      15,
+      32
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 46.437,
+        "y": 54.745
+      }
+    ],
+    "id": "q091"
+  },
+  {
+    "figureId": "p18-f01",
+    "topic": "Linfopoyesis",
+    "subtopic": "Reconocimiento con inmunohistoquímica",
+    "question": "En este corte de médula ósea con inmunohistoquímica para CD20 y azul de metileno, identifique el tipo de célula señalado con A.",
+    "acceptedAnswers": [
+      "Linfocito B",
+      "Linfocitos B",
+      "Linfocito B CD20 positivo",
+      "Linfocito B CD20+",
+      "Linfocito CD20 positivo",
+      "Linfocito CD20+",
+      "Célula B"
+    ],
+    "explanation": "La inmunorreactividad para CD20 apoya la identificación de un linfocito B, tal como indica la pauta. La identificación depende de la tinción en este contexto, porque la forma de un linfocito no permite distinguir con seguridad el linaje.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      15,
+      32
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 28.504,
+        "y": 28.277
+      }
+    ],
+    "id": "q092"
+  },
+  {
+    "figureId": "p19-f01",
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento en frotis",
+    "question": "Identifique la célula señalada con A.",
+    "acceptedAnswers": [
+      "Megacariocito",
+      "Megacariocito maduro",
+      "Megacariocito poliploide",
+      "Célula megacariocítica madura"
+    ],
+    "explanation": "El gran tamaño, el citoplasma abundante y el núcleo multilobulado permiten reconocer un megacariocito en este frotis. Del citoplasma de estas células se forman las plaquetas.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      35
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 18.638,
+        "y": 45.381
+      }
+    ],
+    "id": "q093"
+  },
+  {
+    "figureId": "p19-f01",
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento en frotis",
+    "question": "Identifique la célula señalada con A.",
+    "acceptedAnswers": [
+      "Neutrófilo en banda",
+      "Neutrófilo en cayado",
+      "Neutrófilo abastonado",
+      "Neutrófilo baciliforme",
+      "Célula en banda",
+      "Célula en cayado",
+      "Célula en banda neutrófila",
+      "Banda neutrófila",
+      "Cayado neutrófilo",
+      "Neutrófilo en banda (cayado)",
+      "Banda",
+      "Cayado"
+    ],
+    "explanation": "Se ve un núcleo alargado y curvo en forma de herradura. La cromatina mantiene la continuidad a través de la curva, como corresponde a un neutrófilo en banda o cayado.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      29,
+      30
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 31.301,
+        "y": 90.621
+      }
+    ],
+    "id": "q094"
+  },
+  {
+    "figureId": "p19-f01",
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento en frotis",
+    "question": "Identifique la célula señalada con A.",
+    "acceptedAnswers": [
+      "Neutrófilo en banda",
+      "Neutrófilo en cayado",
+      "Neutrófilo abastonado",
+      "Neutrófilo baciliforme",
+      "Célula en banda",
+      "Célula en cayado",
+      "Célula en banda neutrófila",
+      "Banda neutrófila",
+      "Cayado neutrófilo",
+      "Neutrófilo en banda (cayado)",
+      "Banda",
+      "Cayado"
+    ],
+    "explanation": "El núcleo curvo muestra estrechamientos, pero se conserva una unión gruesa entre sus extremos. Esta continuidad nuclear orienta a un neutrófilo en banda previo a la segmentación madura.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      29,
+      30
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 79.757,
+        "y": 92.71
+      }
+    ],
+    "id": "q095"
+  },
+  {
+    "figureId": "p19-f01",
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento en frotis",
+    "question": "Identifique la célula señalada con A.",
+    "acceptedAnswers": [
+      "Mielocito eosinófilo",
+      "Mielocito eosinofílico",
+      "Mielocito de la serie eosinófila",
+      "Mielocito de eosinófilo",
+      "Mieolocito eosinófilo"
+    ],
+    "explanation": "Los gránulos específicos de tono rojizo orientan al linaje eosinófilo. En A, el núcleo todavía no presenta la lobulación típica del eosinófilo maduro. La pauta identifica la etapa de mielocito.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      29,
+      30
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 61.566,
+        "y": 76.564
+      }
+    ],
+    "id": "q096"
+  },
+  {
+    "figureId": "p19-f01",
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento en frotis",
+    "question": "Identifique la célula señalada con A.",
+    "acceptedAnswers": [
+      "Eritroblasto policromatófilo",
+      "Eritroblasto policromático",
+      "Eritroblasto policromófilo",
+      "Normoblasto policromatófilo",
+      "Normoblasto policromático"
+    ],
+    "explanation": "La cromatina condensada en grumos y el citoplasma con tonos mixtos orientan a un eritroblasto policromatófilo. Su tinción combina la basofilia de los ribosomas y la acidofilia de la hemoglobina en acumulación.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      22,
+      23
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 68.555,
+        "y": 19.425
+      }
+    ],
+    "id": "q097"
+  },
+  {
+    "figureId": "p19-f01",
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento en frotis",
+    "question": "Identifique la célula señalada con A.",
+    "acceptedAnswers": [
+      "Eritroblasto policromatófilo",
+      "Eritroblasto policromático",
+      "Eritroblasto policromófilo",
+      "Normoblasto policromatófilo",
+      "Normoblasto policromático"
+    ],
+    "explanation": "La célula señalada tiene núcleo redondo con cromatina en grumos y conserva basofilia citoplasmática. Es compatible con la etapa policromatófila de la maduración eritroide que indica la pauta.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      22,
+      23
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 12.563,
+        "y": 78.769
+      }
+    ],
+    "id": "q098"
+  },
+  {
+    "figureId": "p19-f01",
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento en frotis",
+    "question": "Identifique la célula señalada con A.",
+    "acceptedAnswers": [
+      "Eritroblasto ortocromático",
+      "Eritroblasto ortocromatófilo",
+      "Eritroblasto acidófilo",
+      "Normoblasto",
+      "Normoblasto ortocromático",
+      "Normoblasto acidófilo",
+      "Eritroblasto ortocromático (normoblasto)"
+    ],
+    "explanation": "El núcleo redondo y muy compacto orienta al eritroblasto ortocromático. Su citoplasma ha acumulado hemoglobina y la siguiente transición es la expulsión del núcleo para formar un reticulocito.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      22,
+      23
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 77.722,
+        "y": 51.89
+      }
+    ],
+    "id": "q099"
+  },
+  {
+    "figureId": "p19-f01",
+    "topic": "Médula ósea",
+    "subtopic": "Reconocimiento en frotis",
+    "question": "Identifique la célula señalada con A.",
+    "acceptedAnswers": [
+      "Eritroblasto ortocromático",
+      "Eritroblasto ortocromatófilo",
+      "Eritroblasto acidófilo",
+      "Normoblasto",
+      "Normoblasto ortocromático",
+      "Normoblasto acidófilo",
+      "Eritroblasto ortocromático (normoblasto)"
+    ],
+    "explanation": "En la pequeña célula de A, la cromatina muy condensada da al núcleo un aspecto picnótico. El eritroblasto ortocromático o normoblasto es la última etapa nucleada de la serie eritroide.",
+    "sourceId": "hemato14",
+    "sourcePages": [
+      22,
+      23
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 21.37,
+        "y": 78.769
+      }
+    ],
+    "id": "q100"
+  }
+]

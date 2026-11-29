@@ -1,0 +1,317 @@
+[
+  {
+    "figureId": "p02-f01",
+    "file": "p02-f01.jpg",
+    "page": 2,
+    "source": "pauta",
+    "marker": "",
+    "cell": "inmunohistoquímica de médula ósea",
+    "alt": "Micrografía de médula ósea con tinción inmunohistoquímica y contraste con azul de metileno."
+  },
+  {
+    "figureId": "p03-f01",
+    "file": "p03-f01.jpg",
+    "page": 3,
+    "source": "pauta",
+    "marker": "",
+    "cell": "corte de hueso esponjoso",
+    "alt": "Corte histológico de hueso esponjoso teñido con hematoxilina y eosina a bajo aumento."
+  },
+  {
+    "figureId": "p04-f01",
+    "file": "p04-f01.jpg",
+    "page": 4,
+    "marker": "",
+    "cell": "médula ósea",
+    "alt": "Frotis de médula ósea con Giemsa a 1000 aumentos. La marca A indica el punto que debes identificar.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p04-f02",
+    "file": "p04-f02.jpg",
+    "page": 4,
+    "marker": "",
+    "cell": "médula ósea",
+    "alt": "Frotis de médula ósea con Giemsa a 1000 aumentos. La marca A indica el punto que debes identificar.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p04-f03",
+    "file": "p04-f03.jpg",
+    "page": 4,
+    "marker": "",
+    "cell": "médula ósea",
+    "alt": "Frotis de médula ósea con Giemsa a 1000 aumentos. La marca A indica el punto que debes identificar.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p04-f04",
+    "file": "p04-f04.jpg",
+    "page": 4,
+    "marker": "",
+    "cell": "médula ósea",
+    "alt": "Frotis de médula ósea con Giemsa a 1000 aumentos. La marca A indica el punto que debes identificar.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p05-f01",
+    "file": "p05-f01.jpg",
+    "page": 5,
+    "marker": "",
+    "cell": "médula ósea",
+    "alt": "Corte de médula ósea con panóptico de Pappenheim a 400 aumentos. La marca A indica el punto que debes identificar.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p06-f01",
+    "file": "p06-f01.jpg",
+    "page": 6,
+    "marker": "A",
+    "cell": "frotis de médula ósea",
+    "alt": "Microfotografía de médula ósea. La marca A señala el elemento evaluado.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p06-f02",
+    "file": "p06-f02.jpg",
+    "page": 6,
+    "marker": "A",
+    "cell": "frotis de médula ósea",
+    "alt": "Microfotografía de médula ósea. La marca A señala el elemento evaluado.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p06-f03",
+    "file": "p06-f03.jpg",
+    "page": 6,
+    "marker": "A",
+    "cell": "frotis de médula ósea",
+    "alt": "Microfotografía de médula ósea. La marca A señala el elemento evaluado.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p06-f04",
+    "file": "p06-f04.jpg",
+    "page": 6,
+    "marker": "A",
+    "cell": "frotis de médula ósea",
+    "alt": "Microfotografía de médula ósea. La marca A señala el elemento evaluado.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p06-f05",
+    "file": "p06-f05.jpg",
+    "page": 6,
+    "marker": "A",
+    "cell": "frotis de médula ósea",
+    "alt": "Microfotografía de médula ósea. La marca A señala el elemento evaluado.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p06-f06",
+    "file": "p06-f06.jpg",
+    "page": 6,
+    "marker": "A",
+    "cell": "frotis de médula ósea",
+    "alt": "Microfotografía de médula ósea. La marca A señala el elemento evaluado.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p06-f07",
+    "file": "p06-f07.jpg",
+    "page": 6,
+    "marker": "A",
+    "cell": "frotis de médula ósea",
+    "alt": "Microfotografía de médula ósea. La marca A señala el elemento evaluado.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p06-f08",
+    "file": "p06-f08.jpg",
+    "page": 6,
+    "marker": "A",
+    "cell": "frotis de médula ósea",
+    "alt": "Microfotografía de médula ósea. La marca A señala el elemento evaluado.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p07-f01",
+    "file": "p07-f01.jpg",
+    "page": 7,
+    "marker": "A",
+    "cell": "frotis de médula ósea",
+    "alt": "Microfotografía de médula ósea. La marca A señala el elemento evaluado.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p07-f02",
+    "file": "p07-f02.jpg",
+    "page": 7,
+    "marker": "A",
+    "cell": "frotis de médula ósea",
+    "alt": "Microfotografía de médula ósea. La marca A señala el elemento evaluado.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p07-f03",
+    "file": "p07-f03.jpg",
+    "page": 7,
+    "marker": "A",
+    "cell": "frotis de médula ósea",
+    "alt": "Microfotografía de médula ósea. La marca A señala el elemento evaluado.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p07-f04",
+    "file": "p07-f04.jpg",
+    "page": 7,
+    "marker": "A",
+    "cell": "frotis de médula ósea",
+    "alt": "Microfotografía de médula ósea. La marca A señala el elemento evaluado.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p07-f05",
+    "file": "p07-f05.jpg",
+    "page": 7,
+    "marker": "A",
+    "cell": "frotis de médula ósea",
+    "alt": "Microfotografía de médula ósea. La marca A señala el elemento evaluado.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p07-f06",
+    "file": "p07-f06.jpg",
+    "page": 7,
+    "marker": "A",
+    "cell": "frotis de médula ósea",
+    "alt": "Microfotografía de médula ósea. La marca A señala el elemento evaluado.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p08-f01",
+    "file": "p08-f01.jpg",
+    "page": 8,
+    "marker": "A",
+    "cell": "preparación de médula ósea",
+    "alt": "Microfotografía de médula ósea. La marca A señala el elemento evaluado.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p08-f02",
+    "file": "p08-f02.jpg",
+    "page": 8,
+    "marker": "A",
+    "cell": "preparación de médula ósea",
+    "alt": "Microfotografía de médula ósea. La marca A señala el elemento evaluado.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p09-f01",
+    "file": "p09-f01.jpg",
+    "page": 9,
+    "marker": "A",
+    "cell": "preparación de médula ósea",
+    "alt": "Microfotografía de médula ósea. La marca A señala el elemento evaluado.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p10-f01",
+    "file": "p10-f01.jpg",
+    "page": 10,
+    "marker": "A",
+    "cell": "Corte medular",
+    "alt": "Corte de médula ósea con panóptico de Pappenheim, 1000×. La marca A indica la zona evaluada.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p11-f01",
+    "file": "p11-f01.jpg",
+    "page": 11,
+    "marker": "A",
+    "cell": "Corte medular",
+    "alt": "Corte de médula ósea teñido con H&E, 400×. La marca A indica la zona evaluada.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p12-f01",
+    "file": "p12-f01.jpg",
+    "page": 12,
+    "marker": "A",
+    "cell": "Frotis medular",
+    "alt": "Campo general de un frotis de médula ósea con Giemsa, 1000×. La marca A indica la zona evaluada.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p12-f02",
+    "file": "p12-f02.jpg",
+    "page": 12,
+    "marker": "A",
+    "cell": "Frotis medular, detalle",
+    "alt": "Detalle de un frotis de médula ósea con Giemsa. La marca A indica la zona evaluada.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p13-f01",
+    "file": "p13-f01.jpg",
+    "page": 13,
+    "marker": "A",
+    "cell": "Corte medular",
+    "alt": "Corte de médula ósea teñido con H&E, 400×. La marca A indica la zona evaluada.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p14-f01",
+    "file": "p14-f01.jpg",
+    "page": 14,
+    "marker": "A",
+    "cell": "Corte medular",
+    "alt": "Corte de médula ósea teñido con H&E, 400×. La marca A indica la zona evaluada.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p15-f01",
+    "file": "p15-f01.jpg",
+    "page": 15,
+    "marker": "A",
+    "cell": "Corte de médula ósea",
+    "alt": "Corte de médula ósea con Giemsa, 400×. La marca A delimita el punto a identificar.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p16-f01",
+    "file": "p16-f01.jpg",
+    "page": 16,
+    "marker": "A",
+    "cell": "Corte de hueso fetal",
+    "alt": "Corte de hueso fetal con hematoxilina y eosina, 400×. La marca A delimita el punto a identificar.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p17-f01",
+    "file": "p17-f01.jpg",
+    "page": 17,
+    "marker": "A",
+    "cell": "Preparación medular con inmunohistoquímica",
+    "alt": "Corte de médula ósea con inmunohistoquímica y azul de metileno, 400×. La marca A señala la célula evaluada.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p18-f01",
+    "file": "p18-f01.jpg",
+    "page": 18,
+    "marker": "A",
+    "cell": "Preparación medular con inmunohistoquímica",
+    "alt": "Corte de médula ósea con inmunohistoquímica y azul de metileno, 400×. La marca A señala la célula evaluada.",
+    "source": "pauta"
+  },
+  {
+    "figureId": "p19-f01",
+    "file": "p19-f01.jpg",
+    "page": 19,
+    "marker": "A",
+    "cell": "Frotis de médula ósea",
+    "alt": "Frotis de médula ósea con Giemsa, 1000×. La marca A señala la célula evaluada.",
+    "source": "pauta"
+  }
+]

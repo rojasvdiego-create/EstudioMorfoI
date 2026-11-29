@@ -124,3 +124,9 @@ Acceso directo en `#hematopoyesis`. Reúne 50 preguntas de selección única, in
 Acceso en `#gimkana-hematopoyesis`. Incluye una sesión con las 22 preguntas del control formativo en su orden original, una práctica con 28 preguntas nuevas y una sesión aleatoria con las 50. Cada pregunta da 90 segundos, usa una figura del control y muestra la solución al confirmar.
 
 `content/gimkana-hematopoyesis.json` contiene los enunciados, variantes y marcas nuevas. `content/hemato-control-gimkana-figures.json` registra las páginas de procedencia. Las soluciones enlazan las diapositivas de las clases 14 y 15.
+
+## Gimkana láminas de hematopoyesis
+
+Acceso en `#gimkana-laminas-hematopoyesis`. Practica las 100 marcas de las 18 láminas de *Imágenes de apoyo · Hematopoyesis* en orden aleatorio, con 90 segundos por identificación y corrección inmediata.
+
+`content/hemato-laminas-gimkana-figures.json` registra la procedencia de las microfotografías. `content/gimkana-laminas-hematopoyesis.json` guarda las posiciones de la marca A y las variantes aceptadas. Los enunciados y las imágenes se muestran antes de responder. Las claves y sus referencias aparecen en la corrección.
