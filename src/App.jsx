@@ -526,9 +526,10 @@ function QuestionFigure({ question, onZoom, onReady, onUnavailable, compact = fa
   const source = embedded || new URL(question.image, document.baseURI).href;
   const src = attempt && !embedded ? `${source}${source.includes('?') ? '&' : '?'}image-retry=${attempt}` : source;
   const markers = Array.isArray(question.imageMarkers) ? question.imageMarkers : [];
-  const image = <div className={`figure-image-wrap figure-canvas${arrowMarkers ? ' figure-canvas-arrows' : ''}`} style={compact ? { maxWidth: ratio ? Math.min(340, 215 * ratio) : 215 } : enlarged ? { width: `${zoomScale * 100}%`, maxWidth: 'none' } : undefined}>
+  const showArrows = arrowMarkers && markers.length > 0;
+  const image = <div className={`figure-image-wrap figure-canvas${showArrows ? ' figure-canvas-arrows' : ''}`} style={compact ? { maxWidth: ratio ? Math.min(340, 215 * ratio) : 215 } : enlarged ? { width: `${zoomScale * 100}%`, maxWidth: 'none' } : undefined}>
     <img src={src} alt={question.imageAlt || 'Figura anatómica del material de Control II.'} loading={compact ? 'lazy' : 'eager'} decoding="async" onLoad={e => { setLoaded(true); setRatio(e.currentTarget.naturalWidth / e.currentTarget.naturalHeight); onReady?.(); }} onError={() => { setFailed(true); onUnavailable?.(); }}/>
-    {loaded && (arrowMarkers ? <div className="figure-arrows" aria-hidden="true">
+    {loaded && (showArrows ? <div className="figure-arrows" aria-hidden="true">
       {markers.map((marker, i) => <FigureArrow key={`${marker.label}-${i}`} marker={marker}/>)}
     </div> : markers.map((marker, i) => <span key={`${marker.label}-${i}`} className={`figure-marker ${marker.x > 85 ? 'marker-label-left' : ''} ${marker.y < 10 ? 'marker-label-below' : ''}`} style={{ left: `${marker.x}%`, top: `${marker.y}%` }} aria-hidden="true"><i/><b>{marker.label}</b></span>))}
   </div>;
@@ -545,7 +546,7 @@ function SourceLink({ question }) {
   const title = question.sourceId === 'solemne2' ? 'Material de estudio' : source?.name || 'Material de estudio';
   const pageLabel = question.sourcePages.length === 1 ? 'página' : 'páginas';
   return <a className="question-source" href={sourceUrl(question.sourcePages[0], question.sourceId)} target="_blank" rel="noreferrer">
-    <FileText size={14}/>{title} · {pageLabel} {question.sourcePages.join(', ')} del PDF<ArrowUpRight size={14}/>
+    <FileText size={14}/>{title}{question.keyReference ? ' · contexto' : ''} · {pageLabel} {question.sourcePages.join(', ')} del PDF<ArrowUpRight size={14}/>
   </a>;
 }
 function ProgressBar({ value }) { return <div className="progress-track" role="progressbar" aria-valuenow={Math.round(value)} aria-valuemin={0} aria-valuemax={100} aria-label="Progreso"><span style={{ width: `${value}%` }}/></div>; }

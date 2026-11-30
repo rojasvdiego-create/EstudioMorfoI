@@ -130,3 +130,9 @@ Acceso en `#gimkana-hematopoyesis`. Incluye una sesión con las 22 preguntas del
 Acceso en `#gimkana-laminas-hematopoyesis`. Practica las 100 marcas de las 18 láminas de *Imágenes de apoyo · Hematopoyesis* en orden aleatorio, con 90 segundos por identificación y corrección inmediata.
 
 `content/hemato-laminas-gimkana-figures.json` registra la procedencia de las microfotografías. `content/gimkana-laminas-hematopoyesis.json` guarda las posiciones de la marca A y las variantes aceptadas. Los enunciados y las imágenes se muestran antes de responder. Las claves y sus referencias aparecen en la corrección.
+
+## Gimkana vasos embrionarios
+
+Acceso en `#gimkana-vasos-embrionarios`. Reúne el control recopilado, los ocho cortes de la guía y sus estaciones de práctica. La sesión mezcla las preguntas de respuesta escrita, da 90 segundos por pregunta y corrige al confirmar.
+
+`content/vasos-embrionarios-gimkana-figures.json` identifica la procedencia de cada recorte. El banco enlaza las páginas de la Clase 15 y cita la recopilación cuando la clave procede de ese documento.

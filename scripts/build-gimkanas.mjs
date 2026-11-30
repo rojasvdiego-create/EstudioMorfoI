@@ -44,9 +44,7 @@ async function buildGimkana(section) {
     const stem = row.question?.trim();
     const markers = row.imageMarkers ?? figure?.markers ?? [];
     if (!validMarkers(markers)) throw new Error(`Marcador de pregunta inválido: ${row.id}`);
-    const target = row.imageMarkers?.length
-      ? `${row.figureId}:${markers.map(({ x, y }) => `${x},${y}`).join('/')}`
-      : figure?.cell;
+    const target = `${row.figureId}:${markers.map(({ x, y }) => `${x},${y}`).join('/')}`;
     const key = `${target}:${normalizeShortAnswer(stem ?? '')}`;
     if (!figure || row.id !== `q${String(index + 1).padStart(3, '0')}`
       || !stem || seen.has(key) || !row.topic?.trim() || !row.subtopic?.trim() || !row.explanation?.trim()) {
@@ -71,7 +69,7 @@ async function buildGimkana(section) {
       sourceId,
       image: figure.image,
       imageAlt: row.imageAlt ?? figure.alt,
-      imageCaption: `${figure.fromClass ? classLabel : 'Pauta ilustrada'} · página ${figure.page}`,
+      imageCaption: `${figure.caption ?? (figure.fromClass ? classLabel : 'Pauta ilustrada')} · página ${figure.page}`,
       ...(markers.length ? { imageMarkers: markers } : {}),
       ...(imageCredit ? { imageCredit } : {}),
     };

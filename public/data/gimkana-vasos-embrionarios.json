@@ -1,0 +1,2009 @@
+[
+  {
+    "topic": "Desarrollo cardíaco",
+    "subtopic": "Relieves del tracto de salida",
+    "question": "¿Qué estructura señala A en el tracto de salida cardíaco?",
+    "acceptedAnswers": [
+      "Cresta troncoconal",
+      "Cresta tronco-conal",
+      "Cresta conotruncal",
+      "Cresta cono-truncal",
+      "Cresta bulbotroncal",
+      "Una cresta troncoconal"
+    ],
+    "explanation": "La clave de la recopilación identifica A como una cresta troncoconal. Estos relieves participan en la división del tracto de salida cardíaco. La página 2 de la clase muestra el desarrollo inicial del corazón como contexto. La clave de esta imagen está en la página 1 de la recopilación.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      2
+    ],
+    "keyReference": "Recopilación del último control HE · página 1",
+    "figureId": "control-p01-f01",
+    "id": "q001",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p01-f01.jpg",
+    "imageAlt": "Microfotografía embrionaria. La marca A indica el elemento evaluado.",
+    "imageCaption": "Recopilación del último control HE · página 1"
+  },
+  {
+    "topic": "Desarrollo cardíaco",
+    "subtopic": "Derivado atrial",
+    "question": "Indica uno de los derivados de la estructura señalada con A.",
+    "acceptedAnswers": [
+      "Porción trabeculada del atrio derecho",
+      "Porción trabeculada del atrio izquierdo",
+      "Atrio derecho",
+      "Atrio izquierdo",
+      "Atrio",
+      "Aurícula derecha",
+      "Aurícula izquierda",
+      "Aurícula",
+      "Orejuela derecha",
+      "Orejuela izquierda",
+      "Porción trabeculada atrial"
+    ],
+    "explanation": "La clave de la recopilación acepta el atrio derecho o el izquierdo. Más precisamente, el atrio primitivo contribuye a las porciones trabeculadas de ambos atrios, incluidas las orejuelas. La página de la clase aporta el contexto del tubo cardíaco. La clave de esta imagen está en la página 1 de la recopilación.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      2
+    ],
+    "keyReference": "Recopilación del último control HE · página 1",
+    "figureId": "control-p01-f02",
+    "id": "q002",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p01-f02.jpg",
+    "imageAlt": "Microfotografía embrionaria. La marca A indica el elemento evaluado.",
+    "imageCaption": "Recopilación del último control HE · página 1"
+  },
+  {
+    "topic": "Desarrollo venoso",
+    "subtopic": "Vaso de unión",
+    "question": "¿Qué vaso embrionario señala A? Incluye el lado.",
+    "acceptedAnswers": [
+      "Vena cardinal común derecha",
+      "Cardinal común derecha",
+      "Conducto de Cuvier derecho",
+      "Conducto derecho de Cuvier",
+      "Vena de Cuvier derecha",
+      "Vena cardinal común del lado derecho"
+    ],
+    "explanation": "A señala la vena cardinal común derecha. A cada lado, este colector se forma por la unión de las venas cardinales anterior y posterior y desemboca en el seno venoso. La diapositiva 29 incluye el corte utilizado.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      22,
+      29
+    ],
+    "figureId": "control-p01-f03",
+    "id": "q003",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p01-f03.jpg",
+    "imageAlt": "Microfotografía embrionaria. La marca A indica el elemento evaluado.",
+    "imageCaption": "Recopilación del último control HE · página 1"
+  },
+  {
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Edad aproximada",
+    "question": "¿A qué semana aproximada del desarrollo corresponde el embrión de la imagen?",
+    "acceptedAnswers": [
+      "Cuarta semana",
+      "4 semanas",
+      "Semana 4",
+      "4",
+      "Cuatro semanas",
+      "Alrededor de 4 semanas",
+      "Aproximadamente 4 semanas",
+      "4.ª semana",
+      "4ta semana",
+      "4a semana",
+      "4 semana",
+      "Cerca de la cuarta semana",
+      "Aproximadamente la cuarta semana"
+    ],
+    "explanation": "La clave de la recopilación sitúa este embrión en torno a la cuarta semana. Se usa la vista completa para reconocer la etapa aproximada. La clase ofrece contexto sobre desarrollo inicial, mientras que la datación de esta imagen procede de la pauta. La clave de esta imagen está en la página 1 de la recopilación.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      2
+    ],
+    "keyReference": "Recopilación del último control HE · página 1",
+    "figureId": "control-p01-f04",
+    "id": "q004",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p01-f04.jpg",
+    "imageAlt": "Vista completa de un embrión para reconocer su etapa de desarrollo.",
+    "imageCaption": "Recopilación del último control HE · página 1"
+  },
+  {
+    "topic": "Desarrollo cardíaco",
+    "subtopic": "Comunicación venosa primitiva",
+    "question": "¿Qué foramen indica A?",
+    "acceptedAnswers": [
+      "Foramen sinoatrial",
+      "Foramen sino-atrial",
+      "Orificio sinoatrial",
+      "Orificio sino-atrial",
+      "Foramen sinoauricular",
+      "Orificio sinoauricular",
+      "Ostium sinoatriale",
+      "Comunicación sinoatrial"
+    ],
+    "explanation": "La clave de la recopilación identifica el foramen sinoatrial. Es la comunicación por la que el seno venoso desemboca en el atrio primitivo. La referencia de clase muestra ambas regiones del tubo cardíaco. La clave de esta imagen está en la página 1 de la recopilación.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      2
+    ],
+    "keyReference": "Recopilación del último control HE · página 1",
+    "figureId": "control-p01-f05",
+    "id": "q005",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p01-f05.jpg",
+    "imageAlt": "Microfotografía embrionaria. La marca A indica el elemento evaluado.",
+    "imageCaption": "Recopilación del último control HE · página 1"
+  },
+  {
+    "topic": "Desarrollo venoso",
+    "subtopic": "Contribución a un vaso definitivo",
+    "question": "¿A qué gran vena definitiva contribuye la estructura embrionaria marcada con A?",
+    "acceptedAnswers": [
+      "Vena cava inferior",
+      "Cava inferior",
+      "VCI",
+      "La vena cava inferior",
+      "Vena cava inferior embrionaria",
+      "Porción de la vena cava inferior",
+      "Segmento de la vena cava inferior"
+    ],
+    "explanation": "La recopilación pide la vena cava inferior como derivado. La clase explica que la cava inferior reúne aportes de distintos vasos y conexiones embrionarias. Aquí se pide el vaso resultante sin especificar un segmento.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "figureId": "control-p01-f06",
+    "id": "q006",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p01-f06.jpg",
+    "imageAlt": "Microfotografía embrionaria y esquema de apoyo. La marca A indica los sitios evaluados.",
+    "imageCaption": "Recopilación del último control HE · página 1"
+  },
+  {
+    "topic": "Origen y arcos aórticos",
+    "subtopic": "Derivado arterial",
+    "question": "¿A cuál arteria definitiva contribuye la estructura señalada con A? Incluye el lado.",
+    "acceptedAnswers": [
+      "Arteria subclavia derecha",
+      "Subclavia derecha",
+      "Porción proximal de la arteria subclavia derecha",
+      "Segmento proximal de la subclavia derecha",
+      "Porción proximal de la subclavia derecha",
+      "Arteria subclavia derecha proximal"
+    ],
+    "explanation": "La pauta identifica como derivado la subclavia derecha. La porción proximal de esta arteria procede del IV arco derecho, y otros segmentos reciben aportes de la aorta dorsal derecha y la séptima intersegmentaria derecha.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      8,
+      9,
+      10
+    ],
+    "figureId": "control-p01-f07",
+    "id": "q007",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p01-f07.jpg",
+    "imageAlt": "Microfotografía embrionaria y esquema de apoyo. La marca A indica los sitios evaluados.",
+    "imageCaption": "Recopilación del último control HE · página 1"
+  },
+  {
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Vaso arterial dorsal",
+    "question": "¿Qué vaso embrionario señala A? Incluye el lado.",
+    "acceptedAnswers": [
+      "Aorta dorsal izquierda",
+      "Arteria aorta dorsal izquierda",
+      "Aorta dorsal del lado izquierdo",
+      "Aorta dorsal embrionaria izquierda"
+    ],
+    "explanation": "La clave identifica la aorta dorsal izquierda. En este nivel se observan dos aortas dorsales, una a cada lado del eje embrionario. La diapositiva recoge esta disposición en cortes comparables.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      3,
+      15
+    ],
+    "figureId": "control-p01-f08",
+    "id": "q008",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p01-f08.jpg",
+    "imageAlt": "Microfotografía embrionaria. La marca A indica el elemento evaluado.",
+    "imageCaption": "Recopilación del último control HE · página 1"
+  },
+  {
+    "topic": "Desarrollo cardíaco",
+    "subtopic": "Contribución celular",
+    "question": "¿Qué población celular embrionaria contribuye de forma característica a la estructura señalada con A?",
+    "acceptedAnswers": [
+      "Células de la cresta neural",
+      "Células de las crestas neurales",
+      "Células de la cresta neural cardíaca",
+      "Células de la cresta neural cardiaca",
+      "Cresta neural cardíaca",
+      "Cresta neural",
+      "Crestas neurales",
+      "Neurocrestas",
+      "Células de neurocresta",
+      "Células derivadas de la cresta neural cardíaca"
+    ],
+    "explanation": "La clave de la recopilación señala las células de la cresta neural. La cresta neural cardíaca aporta células a las crestas del tracto de salida y participa en su tabicación. La página de la clase se incluye como contexto del desarrollo cardíaco. La clave de esta imagen está en la página 1 de la recopilación.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      2
+    ],
+    "keyReference": "Recopilación del último control HE · página 1",
+    "figureId": "control-p01-f09",
+    "id": "q009",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p01-f09.jpg",
+    "imageAlt": "Microfotografía embrionaria. La marca A indica el elemento evaluado.",
+    "imageCaption": "Recopilación del último control HE · página 1"
+  },
+  {
+    "topic": "Corazón embrionario",
+    "subtopic": "Canal auriculoventricular",
+    "question": "¿Qué estructura señala A en el canal auriculoventricular?",
+    "acceptedAnswers": [
+      "Almohadilla endocárdica",
+      "Cojín endocárdico",
+      "Almohadilla endocárdica auriculoventricular",
+      "Cojín endocárdico del canal auriculoventricular",
+      "Almohadillas endocárdicas",
+      "Cojines endocárdicos"
+    ],
+    "explanation": "Las almohadillas endocárdicas son engrosamientos de tejido dentro del canal auriculoventricular. Participan en la separación del canal y en la formación de estructuras valvulares y septales. La clave de esta imagen está en la página 2 de la recopilación.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      2
+    ],
+    "keyReference": "Recopilación del último control HE · página 2",
+    "figureId": "control-p02-f01",
+    "id": "q010",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p02-f01.jpg",
+    "imageAlt": "Microfotografía embrionaria. La marca A indica el elemento evaluado.",
+    "imageCaption": "Recopilación del último control HE · página 2"
+  },
+  {
+    "topic": "Corazón embrionario",
+    "subtopic": "Suspensión del tubo cardíaco",
+    "question": "¿Qué estructura embrionaria señala A en el borde dorsal del corazón?",
+    "acceptedAnswers": [
+      "Mesocardio dorsal",
+      "Mesocardio posterior",
+      "El mesocardio dorsal"
+    ],
+    "explanation": "El mesocardio dorsal es la unión transitoria que sujeta el tubo cardíaco a la pared dorsal de la cavidad pericárdica. En el corte ocupa el puente de tejido señalado. La clave de esta imagen está en la página 2 de la recopilación.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      2
+    ],
+    "keyReference": "Recopilación del último control HE · página 2",
+    "figureId": "control-p02-f02",
+    "id": "q011",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p02-f02.jpg",
+    "imageAlt": "Microfotografía embrionaria. La marca A indica el elemento evaluado.",
+    "imageCaption": "Recopilación del último control HE · página 2"
+  },
+  {
+    "topic": "Desarrollo venoso",
+    "subtopic": "Identificación de las venas vitelinas",
+    "question": "¿Qué vaso embrionario señala A? Incluye el lado indicado en el esquema.",
+    "acceptedAnswers": [
+      "Vena vitelina derecha",
+      "Vitelina derecha",
+      "Vena onfalomesentérica derecha",
+      "Vena omfalomesentérica derecha",
+      "Vena vitelina del lado derecho",
+      "Vena derecha del saco vitelino"
+    ],
+    "explanation": "El esquema adjunto permite seguir la vena vitelina derecha. Al inicio, las venas vitelinas son pares y transportan sangre del saco vitelino hacia el seno venoso.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      31,
+      21
+    ],
+    "figureId": "control-p02-f03",
+    "id": "q012",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p02-f03.jpg",
+    "imageAlt": "Microfotografía embrionaria. La marca A indica el elemento evaluado.",
+    "imageCaption": "Recopilación del último control HE · página 2"
+  },
+  {
+    "topic": "Corazón embrionario",
+    "subtopic": "Origen de la hoja parietal",
+    "question": "¿De qué hoja del mesodermo lateral deriva el revestimiento parietal señalado con A?",
+    "acceptedAnswers": [
+      "Mesodermo lateral somático",
+      "Hoja somática del mesodermo lateral",
+      "Mesodermo somático",
+      "Mesodermo parietal",
+      "Hoja parietal del mesodermo lateral",
+      "Mesodermo lateral parietal",
+      "Somatopleura",
+      "Hoja somática"
+    ],
+    "explanation": "La punta se sitúa en el revestimiento parietal de la cavidad pericárdica. La hoja somática o parietal del mesodermo lateral contribuye al revestimiento parietal de las cavidades serosas. La clave de esta imagen está en la página 2 de la recopilación.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      2
+    ],
+    "keyReference": "Recopilación del último control HE · página 2",
+    "figureId": "control-p02-f04",
+    "id": "q013",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p02-f04.jpg",
+    "imageAlt": "Microfotografía embrionaria. La marca A indica el elemento evaluado.",
+    "imageCaption": "Recopilación del último control HE · página 2"
+  },
+  {
+    "topic": "Arcos y aortas",
+    "subtopic": "Origen de la vía pulmonar derecha",
+    "question": "¿Qué arco aórtico contribuye a formar el segmento arterial señalado con A? Incluye el lado.",
+    "acceptedAnswers": [
+      "Sexto arco aórtico derecho",
+      "VI arco aórtico derecho",
+      "6.º arco aórtico derecho",
+      "6° arco aórtico derecho",
+      "6to arco aórtico derecho",
+      "Sexto arco derecho",
+      "6 arco aórtico derecho",
+      "Sexto arco arterial derecho",
+      "Arco aórtico VI derecho"
+    ],
+    "explanation": "La clave vincula esta vía con la porción proximal de la arteria pulmonar derecha, a la que contribuye el sexto arco aórtico derecho. Su conexión distal con la aorta dorsal involuciona.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      8,
+      10,
+      15
+    ],
+    "figureId": "control-p02-f05",
+    "id": "q014",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p02-f05.jpg",
+    "imageAlt": "Microfotografía embrionaria. La marca A indica el elemento evaluado.",
+    "imageCaption": "Recopilación del último control HE · página 2"
+  },
+  {
+    "topic": "Corazón embrionario",
+    "subtopic": "Comunicación interatrial inicial",
+    "question": "¿Qué abertura interatrial señala A en este corte?",
+    "acceptedAnswers": [
+      "Ostium primum",
+      "Ostio primario",
+      "Orificio primario",
+      "Foramen primum",
+      "Ostium primario",
+      "Abertura interatrial primaria",
+      "Primer orificio interatrial"
+    ],
+    "explanation": "El ostium primum es el espacio entre el borde libre del septum primum y las almohadillas endocárdicas. Se va reduciendo a medida que el septo crece hacia ellas. La clave de esta imagen está en la página 2 de la recopilación.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      2
+    ],
+    "keyReference": "Recopilación del último control HE · página 2",
+    "figureId": "control-p02-f06",
+    "id": "q015",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p02-f06.jpg",
+    "imageAlt": "Microfotografía embrionaria. La marca A indica el elemento evaluado.",
+    "imageCaption": "Recopilación del último control HE · página 2"
+  },
+  {
+    "topic": "Arcos y aortas",
+    "subtopic": "Lateralidad de la aorta dorsal",
+    "question": "¿Qué vaso señala la flecha? Indica el lado del embrión.",
+    "acceptedAnswers": [
+      "Aorta dorsal izquierda",
+      "Aorta dorsal del lado izquierdo",
+      "Aorta dorsal izq",
+      "Aorta dorsal embrionaria izquierda"
+    ],
+    "explanation": "El perfil pertenece a la aorta dorsal izquierda en la orientación de la preparación. Las aortas dorsales inicialmente son pares y se sitúan a los lados del eje embrionario.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      13,
+      3
+    ],
+    "figureId": "control-p02-f07",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 59.971,
+        "y": 32.5
+      }
+    ],
+    "id": "q016",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p02-f07.jpg",
+    "imageAlt": "Microfotografía embrionaria. La marca A indica el elemento evaluado.",
+    "imageCaption": "Recopilación del último control HE · página 2"
+  },
+  {
+    "topic": "Arcos y aortas",
+    "subtopic": "Aorta del lado ventral",
+    "question": "¿Qué vaso embrionario señala la flecha en este corte craneal?",
+    "acceptedAnswers": [
+      "Aorta ventral",
+      "Aorta ventral izquierda",
+      "Aorta ventral embrionaria"
+    ],
+    "explanation": "La flecha termina en uno de los perfiles aórticos ventrales, junto a la faringe. La división del tronco arterioso común origina la aorta ascendente y el tronco pulmonar. Localiza primero el perfil que marca el corte para reconocer el vaso.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      4,
+      10
+    ],
+    "figureId": "control-p02-f08",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 62.266,
+        "y": 58.258
+      }
+    ],
+    "id": "q017",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p02-f08.jpg",
+    "imageAlt": "Microfotografía embrionaria. La marca A indica el elemento evaluado.",
+    "imageCaption": "Recopilación del último control HE · página 2"
+  },
+  {
+    "topic": "Corazón embrionario",
+    "subtopic": "Derivado atrial",
+    "question": "¿Qué atrio adulto se relaciona con la región marcada? Incluye el lado.",
+    "acceptedAnswers": [
+      "Atrio derecho",
+      "Aurícula derecha",
+      "Atrio derecho del corazón",
+      "Aurícula derecha del corazón",
+      "Atrio der",
+      "Aurícula der"
+    ],
+    "explanation": "La recopilación relaciona la región señalada con el atrio derecho. El atrio primitivo aporta el componente trabeculado. El cuerno derecho del seno venoso contribuye a la pared lisa del atrio derecho. La clave de esta imagen está en la página 2 de la recopilación.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      2,
+      29
+    ],
+    "keyReference": "Recopilación del último control HE · página 2",
+    "figureId": "control-p02-f09",
+    "id": "q018",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p02-f09.jpg",
+    "imageAlt": "Microfotografía embrionaria. La flecha indica el elemento evaluado.",
+    "imageCaption": "Recopilación del último control HE · página 2"
+  },
+  {
+    "topic": "Desarrollo venoso",
+    "subtopic": "Recepción del retorno embrionario",
+    "question": "¿Qué estructura cardíaca embrionaria señala la flecha?",
+    "acceptedAnswers": [
+      "Seno venoso",
+      "Seno venoso embrionario",
+      "Sinus venosus",
+      "Seno venoso del corazón primitivo"
+    ],
+    "explanation": "El seno venoso está en el extremo de entrada del corazón primitivo. Allí llegan las venas cardinales, vitelinas y umbilicales antes de que la sangre pase al atrio.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      2,
+      21,
+      22
+    ],
+    "figureId": "control-p03-f01",
+    "id": "q019",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p03-f01.jpg",
+    "imageAlt": "Microfotografía embrionaria. La flecha indica el elemento evaluado.",
+    "imageCaption": "Recopilación del último control HE · página 3"
+  },
+  {
+    "topic": "Arcos y aortas",
+    "subtopic": "Vía de salida pulmonar",
+    "question": "¿Qué estructura del tracto de salida señala la flecha?",
+    "acceptedAnswers": [
+      "Tronco pulmonar",
+      "Tronco arterial pulmonar",
+      "Tronco de la arteria pulmonar",
+      "Arteria pulmonar principal",
+      "Tronco de las arterias pulmonares"
+    ],
+    "explanation": "El tronco pulmonar forma la vía de salida que se continúa con los arcos pulmonares en el preparado. Reconoce el tramo común antes de seguir las ramas de cada lado.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      15,
+      10
+    ],
+    "figureId": "control-p03-f02",
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 54.608,
+        "y": 66.742
+      }
+    ],
+    "id": "q020",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p03-f02.jpg",
+    "imageAlt": "Microfotografía embrionaria. La marca A indica el elemento evaluado.",
+    "imageCaption": "Recopilación del último control HE · página 3"
+  },
+  {
+    "topic": "Corazón embrionario",
+    "subtopic": "Revestimiento del corazón",
+    "question": "¿Qué capa del corazón señala la flecha en este corte?",
+    "acceptedAnswers": [
+      "Endocardio",
+      "El endocardio",
+      "Capa endocárdica",
+      "Revestimiento endocárdico",
+      "Endocardio embrionario"
+    ],
+    "explanation": "El endocardio reviste la luz de las cavidades del corazón. En la preparación, sigue el borde interno que queda en contacto con la luz para ubicar la capa señalada. La clave de esta imagen está en la página 3 de la recopilación.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      2
+    ],
+    "keyReference": "Recopilación del último control HE · página 3",
+    "figureId": "control-p03-f03",
+    "id": "q021",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/control-p03-f03.jpg",
+    "imageAlt": "Microfotografía embrionaria. La flecha indica el elemento evaluado.",
+    "imageCaption": "Recopilación del último control HE · página 3"
+  },
+  {
+    "figureId": "guia-p02-f01",
+    "topic": "Sistema arterial",
+    "subtopic": "Pares vasculares",
+    "question": "En este corte craneal de pollo de 24 horas, ¿qué par de vasos señalan A y B?",
+    "acceptedAnswers": [
+      "Aortas dorsales derecha e izquierda",
+      "Aortas dorsales",
+      "Par de aortas dorsales",
+      "Aorta dorsal derecha e izquierda",
+      "Aorta dorsal izquierda y derecha",
+      "Aortas dorsales izquierda y derecha",
+      "Aorta dorsal"
+    ],
+    "explanation": "A y B se ubican en las luces del par dorsal. En este corte, ambas aortas dorsales flanquean el eje y quedan próximas a la vesícula encefálica.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      3,
+      4
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 57.485,
+        "y": 55.014
+      },
+      {
+        "label": "B",
+        "x": 30.662,
+        "y": 62.607
+      }
+    ],
+    "id": "q022",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p02-f01.jpg",
+    "imageAlt": "Corte transversal de la cabeza de un embrión de pollo de 24 horas.",
+    "imageCaption": "Guía de vasos embrionarios · página 2"
+  },
+  {
+    "figureId": "guia-p02-f01",
+    "topic": "Sistema arterial",
+    "subtopic": "Conexión entre pares vasculares",
+    "question": "En este corte craneal de pollo de 24 horas, ¿qué vaso embrionario señala A?",
+    "acceptedAnswers": [
+      "Primer arco aórtico izquierdo",
+      "Primer arco aórtico",
+      "Arco aórtico I izquierdo",
+      "Arco aórtico I",
+      "I arco aórtico izquierdo",
+      "I arco aórtico",
+      "Arco aórtico 1 izquierdo",
+      "Arco aórtico 1",
+      "1er arco aórtico izquierdo"
+    ],
+    "explanation": "A señala el primer arco aórtico izquierdo. El vaso conecta la aorta ventral con la aorta dorsal izquierda a lo largo del costado de la faringe.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      3,
+      4
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 57.485,
+        "y": 69.341
+      }
+    ],
+    "id": "q023",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p02-f01.jpg",
+    "imageAlt": "Corte transversal de la cabeza de un embrión de pollo de 24 horas.",
+    "imageCaption": "Guía de vasos embrionarios · página 2"
+  },
+  {
+    "figureId": "guia-p02-f01",
+    "topic": "Sistema arterial",
+    "subtopic": "Pares vasculares",
+    "question": "En este corte craneal de pollo de 24 horas, ¿qué par de vasos señalan A y B?",
+    "acceptedAnswers": [
+      "Aortas ventrales derecha e izquierda",
+      "Aortas ventrales",
+      "Par de aortas ventrales",
+      "Aorta ventral derecha e izquierda",
+      "Aorta ventral izquierda y derecha",
+      "Aortas ventrales izquierda y derecha",
+      "Aorta ventral"
+    ],
+    "explanation": "Las aortas ventrales se sitúan a ambos lados de la línea media en el nivel ventral de la faringe. Se comunican con las dorsales mediante los arcos.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      4
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 54.291,
+        "y": 79.943
+      },
+      {
+        "label": "B",
+        "x": 33.576,
+        "y": 78.45
+      }
+    ],
+    "id": "q024",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p02-f01.jpg",
+    "imageAlt": "Corte transversal de la cabeza de un embrión de pollo de 24 horas.",
+    "imageCaption": "Guía de vasos embrionarios · página 2"
+  },
+  {
+    "figureId": "guia-p02-f01",
+    "topic": "Orientación del corte",
+    "subtopic": "Referencia de la cabeza",
+    "question": "En este corte craneal de pollo de 24 horas, ¿qué estructura señala A?",
+    "acceptedAnswers": [
+      "Vesícula encefálica",
+      "Vesícula encefálica embrionaria",
+      "Vesícula encefálica primitiva",
+      "Vesícula cerebral",
+      "Vesícula del encéfalo"
+    ],
+    "explanation": "La vesícula encefálica es el gran perfil de pared gruesa situado en la región dorsal. Sirve para orientar la disposición de los vasos en el corte.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      4
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 27.545,
+        "y": 34.67
+      }
+    ],
+    "id": "q025",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p02-f01.jpg",
+    "imageAlt": "Corte transversal de la cabeza de un embrión de pollo de 24 horas.",
+    "imageCaption": "Guía de vasos embrionarios · página 2"
+  },
+  {
+    "figureId": "guia-p02-f01",
+    "topic": "Orientación del corte",
+    "subtopic": "Referencia de la cabeza",
+    "question": "En este corte craneal de pollo de 24 horas, ¿qué cavidad señala A?",
+    "acceptedAnswers": [
+      "Faringe primitiva",
+      "Faringe",
+      "Luz de la faringe",
+      "Luz faríngea",
+      "Luz de la faringe primitiva",
+      "Luz faríngea primitiva",
+      "Cavidad faríngea",
+      "Cavidad faríngea primitiva"
+    ],
+    "explanation": "A se encuentra en la luz de la faringe primitiva, un espacio en la línea media. A sus lados discurren los arcos que unen los pares aórticos.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      3,
+      4
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 43.114,
+        "y": 72.206
+      }
+    ],
+    "id": "q026",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p02-f01.jpg",
+    "imageAlt": "Corte transversal de la cabeza de un embrión de pollo de 24 horas.",
+    "imageCaption": "Guía de vasos embrionarios · página 2"
+  },
+  {
+    "figureId": "guia-p03-f01",
+    "topic": "Sistema venoso",
+    "subtopic": "Vaso de la cabeza",
+    "question": "En este corte de la cabeza de un embrión de pollo de tres días, ¿qué vaso señala A?",
+    "acceptedAnswers": [
+      "Vena cardinal anterior izquierda",
+      "Vena precardinal izquierda",
+      "Vena cardinal anterior",
+      "Vena precardinal",
+      "Cardinal anterior izquierda",
+      "Precardinal izquierda",
+      "Cardinal anterior",
+      "Precardinal"
+    ],
+    "explanation": "La marca señala una vena precardinal o cardinal anterior, del lado izquierdo embrionario. Este par recoge la sangre de los plexos venosos cerebrales.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      12,
+      22
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 55.034,
+        "y": 32.515
+      }
+    ],
+    "id": "q027",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p03-f01.jpg",
+    "imageAlt": "Corte transversal de la cabeza flexionada de un embrión de pollo de tres días.",
+    "imageCaption": "Guía de vasos embrionarios · página 3"
+  },
+  {
+    "figureId": "guia-p03-f01",
+    "topic": "Sistema arterial",
+    "subtopic": "Vaso de la cabeza",
+    "question": "En este corte de la cabeza de un embrión de pollo de tres días, ¿qué vaso señala A?",
+    "acceptedAnswers": [
+      "Aorta dorsal",
+      "Aorta dorsal izquierda",
+      "Arteria aorta dorsal",
+      "Arteria aorta dorsal izquierda"
+    ],
+    "explanation": "La aorta dorsal se reconoce por su posición al lado del eje y dorsal a la faringe. En esta preparación, la marca señala la aorta dorsal izquierda.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      3,
+      12,
+      13
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 59.732,
+        "y": 43.252
+      }
+    ],
+    "id": "q028",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p03-f01.jpg",
+    "imageAlt": "Corte transversal de la cabeza flexionada de un embrión de pollo de tres días.",
+    "imageCaption": "Guía de vasos embrionarios · página 3"
+  },
+  {
+    "figureId": "guia-p03-f01",
+    "topic": "Sistema arterial",
+    "subtopic": "Vaso de la cabeza",
+    "question": "En este corte de la cabeza de un embrión de pollo de tres días, ¿qué vaso señala A?",
+    "acceptedAnswers": [
+      "Primer arco aórtico",
+      "Primer arco aórtico derecho",
+      "Arco aórtico I",
+      "Arco aórtico I derecho",
+      "I arco aórtico",
+      "I arco aórtico derecho",
+      "Arco aórtico 1",
+      "Arco aórtico 1 derecho",
+      "1er arco aórtico derecho"
+    ],
+    "explanation": "La pequeña luz indicada pertenece al primer arco aórtico, que discurre dentro de la primera prominencia faríngea. En la orientación de la pauta corresponde al lado derecho del embrión.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      3,
+      12,
+      13
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 37.584,
+        "y": 65.337
+      }
+    ],
+    "id": "q029",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p03-f01.jpg",
+    "imageAlt": "Corte transversal de la cabeza flexionada de un embrión de pollo de tres días.",
+    "imageCaption": "Guía de vasos embrionarios · página 3"
+  },
+  {
+    "figureId": "guia-p03-f01",
+    "topic": "Orientación del corte",
+    "subtopic": "Cavidad en el plano de corte",
+    "question": "En este corte de la cabeza flexionada, ¿qué cavidad central señala A?",
+    "acceptedAnswers": [
+      "Faringe primitiva",
+      "Faringe",
+      "Luz de la faringe",
+      "Luz faríngea",
+      "Luz de la faringe primitiva",
+      "Luz faríngea primitiva",
+      "Cavidad faríngea",
+      "Cavidad faríngea primitiva"
+    ],
+    "explanation": "La luz faríngea se encuentra entre las prominencias faríngeas. Reconocerla ayuda a localizar las luces vasculares que recorren el tejido de esas prominencias.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      12,
+      13
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 47.987,
+        "y": 55.521
+      }
+    ],
+    "id": "q030",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p03-f01.jpg",
+    "imageAlt": "Corte transversal de la cabeza flexionada de un embrión de pollo de tres días.",
+    "imageCaption": "Guía de vasos embrionarios · página 3"
+  },
+  {
+    "figureId": "guia-p04-f01",
+    "sourceId": "vascular15",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Cerdo de 10 mm",
+    "question": "¿Qué estructura indica A?",
+    "acceptedAnswers": [
+      "Tercer arco aórtico",
+      "III arco aórtico",
+      "3er arco aórtico",
+      "Arco aórtico III",
+      "Arco aórtico 3",
+      "Arco aórtico tercero"
+    ],
+    "explanation": "A señala un tramo del tercer arco aórtico dentro de la región faríngea. El vaso comunica el eje arterial ventral con la aorta dorsal.",
+    "sourcePages": [
+      14
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 32.38,
+        "y": 63.27
+      }
+    ],
+    "id": "q031",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p04-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La marca A señala la región evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 4"
+  },
+  {
+    "figureId": "guia-p04-f01",
+    "sourceId": "vascular15",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Cerdo de 10 mm",
+    "question": "¿Qué estructura indica A?",
+    "acceptedAnswers": [
+      "Tercer arco aórtico",
+      "III arco aórtico",
+      "3er arco aórtico",
+      "Arco aórtico III",
+      "Arco aórtico 3",
+      "Arco aórtico tercero"
+    ],
+    "explanation": "El contenido sanguíneo perfila una de las porciones del tercer arco aórtico. La serie muestra distintos perfiles del vaso al atravesar la región faríngea.",
+    "sourcePages": [
+      14
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 49.09,
+        "y": 70.24
+      }
+    ],
+    "id": "q032",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p04-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La marca A señala la región evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 4"
+  },
+  {
+    "figureId": "guia-p04-f01",
+    "sourceId": "vascular15",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Cerdo de 10 mm",
+    "question": "¿Qué estructura indica A?",
+    "acceptedAnswers": [
+      "Tercer arco aórtico",
+      "III arco aórtico",
+      "3er arco aórtico",
+      "Arco aórtico III",
+      "Arco aórtico 3",
+      "Arco aórtico tercero"
+    ],
+    "explanation": "La luz que señala A pertenece al tercer arco aórtico. En este campo se distingue el perfil vascular del tejido que forma el tercer arco faríngeo.",
+    "sourcePages": [
+      14
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 68.15,
+        "y": 44.24
+      }
+    ],
+    "id": "q033",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p04-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La marca A señala la región evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 4"
+  },
+  {
+    "figureId": "guia-p04-f01",
+    "sourceId": "vascular15",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Cerdo de 10 mm",
+    "question": "¿Qué estructura indica A?",
+    "acceptedAnswers": [
+      "Tercer arco faríngeo",
+      "III arco faríngeo",
+      "3er arco faríngeo",
+      "Arco faríngeo III",
+      "Arco faríngeo 3",
+      "Tercer arco branquial",
+      "III arco branquial",
+      "Arco branquial III"
+    ],
+    "explanation": "A señala el espesor de la prominencia del tercer arco faríngeo. En esta región, el tercer arco aórtico discurre dentro de la masa tisular.",
+    "sourcePages": [
+      14
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 69.45,
+        "y": 34.05
+      }
+    ],
+    "id": "q034",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p04-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La marca A señala la región evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 4"
+  },
+  {
+    "figureId": "guia-p04-f01",
+    "sourceId": "vascular15",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Cerdo de 10 mm",
+    "question": "¿Qué estructura indica A?",
+    "acceptedAnswers": [
+      "Segundo arco faríngeo",
+      "II arco faríngeo",
+      "2do arco faríngeo",
+      "Arco faríngeo II",
+      "Arco faríngeo 2",
+      "Segundo arco branquial",
+      "II arco branquial",
+      "Arco branquial II"
+    ],
+    "explanation": "La prominencia señalada corresponde al segundo arco faríngeo. Se reconoce por su posición junto a la hendidura que lo separa del tercer arco.",
+    "sourcePages": [
+      14
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 86.16,
+        "y": 29.76
+      }
+    ],
+    "id": "q035",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p04-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La marca A señala la región evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 4"
+  },
+  {
+    "figureId": "guia-p04-f01",
+    "sourceId": "vascular15",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Cerdo de 10 mm",
+    "question": "¿Qué estructura indica A?",
+    "acceptedAnswers": [
+      "Aorta dorsal",
+      "Aortas dorsales",
+      "Aorta dorsal derecha",
+      "Aorta dorsal izquierda",
+      "Arteria aorta dorsal"
+    ],
+    "explanation": "La marca señala la luz de la aorta dorsal, hacia el extremo dorsal del trayecto del tercer arco aórtico. La sangre realza el perfil vascular.",
+    "sourcePages": [
+      14
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 20.63,
+        "y": 46.38
+      }
+    ],
+    "id": "q036",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p04-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La marca A señala la región evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 4"
+  },
+  {
+    "figureId": "guia-p05-f01",
+    "sourceId": "vascular15",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Cerdo de 10 mm",
+    "question": "¿Qué estructura indica A?",
+    "acceptedAnswers": [
+      "Aorta dorsal",
+      "Aortas dorsales",
+      "Aorta dorsal derecha",
+      "Aorta dorsal izquierda",
+      "Arteria aorta dorsal"
+    ],
+    "explanation": "A señala una de las aortas dorsales. El par ocupa una posición más próxima al eje del embrión que los perfiles amplios de las venas precardinales.",
+    "sourcePages": [
+      15
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 27.15,
+        "y": 24.05
+      }
+    ],
+    "id": "q037",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p05-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La marca A señala la región evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 5"
+  },
+  {
+    "figureId": "guia-p05-f01",
+    "sourceId": "vascular15",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Cerdo de 10 mm",
+    "question": "¿Qué estructura indica A?",
+    "acceptedAnswers": [
+      "Aorta dorsal",
+      "Aortas dorsales",
+      "Aorta dorsal derecha",
+      "Aorta dorsal izquierda",
+      "Arteria aorta dorsal"
+    ],
+    "explanation": "Este perfil vascular pertenece al par de aortas dorsales. La relación con el canal precardinal más lateral permite distinguir los dos pares vasculares.",
+    "sourcePages": [
+      15
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 69.66,
+        "y": 23.9
+      }
+    ],
+    "id": "q038",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p05-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La marca A señala la región evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 5"
+  },
+  {
+    "figureId": "guia-p05-f01",
+    "sourceId": "vascular15",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Cerdo de 10 mm",
+    "question": "¿Qué estructura indica A?",
+    "acceptedAnswers": [
+      "Vena precardinal",
+      "Venas precardinales",
+      "Vena cardinal anterior",
+      "Venas cardinales anteriores",
+      "Vena precardinal derecha",
+      "Vena precardinal izquierda",
+      "Vena cardinal anterior derecha",
+      "Vena cardinal anterior izquierda"
+    ],
+    "explanation": "El perfil señalado corresponde a una vena precardinal, también llamada vena cardinal anterior. En este campo queda lateral al par de aortas dorsales.",
+    "sourcePages": [
+      15
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 22.85,
+        "y": 34.8
+      }
+    ],
+    "id": "q039",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p05-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La marca A señala la región evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 5"
+  },
+  {
+    "figureId": "guia-p05-f01",
+    "sourceId": "vascular15",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Cerdo de 10 mm",
+    "question": "¿Qué estructura indica A?",
+    "acceptedAnswers": [
+      "Vena precardinal",
+      "Venas precardinales",
+      "Vena cardinal anterior",
+      "Venas cardinales anteriores",
+      "Vena precardinal derecha",
+      "Vena precardinal izquierda",
+      "Vena cardinal anterior derecha",
+      "Vena cardinal anterior izquierda"
+    ],
+    "explanation": "La luz venosa de calibre amplio que indica A es una vena precardinal. Su posición lateral respecto de la aorta dorsal orienta el reconocimiento.",
+    "sourcePages": [
+      15
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 81.09,
+        "y": 35.4
+      }
+    ],
+    "id": "q040",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p05-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La marca A señala la región evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 5"
+  },
+  {
+    "figureId": "guia-p05-f01",
+    "sourceId": "vascular15",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Cerdo de 10 mm",
+    "question": "¿Qué estructura indica A?",
+    "acceptedAnswers": [
+      "Sexto arco aórtico",
+      "VI arco aórtico",
+      "6to arco aórtico",
+      "Arco aórtico VI",
+      "Arco aórtico 6",
+      "Sextos arcos aórticos",
+      "Sexto arco aórtico derecho",
+      "Sexto arco aórtico izquierdo"
+    ],
+    "explanation": "La marca cae sobre una de las ramas pares de la vía pulmonar embrionaria. En este corte cada rama del trayecto en Y corresponde al sexto arco aórtico de su lado.",
+    "sourcePages": [
+      15
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 44.76,
+        "y": 56.28
+      }
+    ],
+    "id": "q041",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p05-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La marca A señala la región evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 5"
+  },
+  {
+    "figureId": "guia-p05-f01",
+    "sourceId": "vascular15",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Cerdo de 10 mm",
+    "question": "¿Qué estructura indica A?",
+    "acceptedAnswers": [
+      "Sexto arco aórtico",
+      "VI arco aórtico",
+      "6to arco aórtico",
+      "Arco aórtico VI",
+      "Arco aórtico 6",
+      "Sextos arcos aórticos",
+      "Sexto arco aórtico derecho",
+      "Sexto arco aórtico izquierdo"
+    ],
+    "explanation": "A señala un sexto arco aórtico después de la separación de las dos ramas de la vía pulmonar. El tramo común antes de esa división corresponde al tronco pulmonar.",
+    "sourcePages": [
+      15
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 57.87,
+        "y": 52.65
+      }
+    ],
+    "id": "q042",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p05-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La marca A señala la región evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 5"
+  },
+  {
+    "figureId": "guia-p05-f01",
+    "sourceId": "vascular15",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Cerdo de 10 mm",
+    "question": "¿Qué estructura indica A?",
+    "acceptedAnswers": [
+      "Tronco aórtico",
+      "Tronco de la aorta",
+      "Vía de salida aórtica",
+      "Vía aórtica"
+    ],
+    "explanation": "A señala la pequeña luz de la vía aórtica del tracto de salida en división. El tabique bulbar se interpone entre esta luz y la vía pulmonar.",
+    "sourcePages": [
+      15
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 33.15,
+        "y": 69.29
+      }
+    ],
+    "id": "q043",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p05-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La marca A señala la región evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 5"
+  },
+  {
+    "figureId": "guia-p05-f01",
+    "sourceId": "vascular15",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Cerdo de 10 mm",
+    "question": "¿Qué estructura indica A?",
+    "acceptedAnswers": [
+      "Tronco pulmonar",
+      "Tronco arterial pulmonar",
+      "Vía de salida pulmonar",
+      "Vía pulmonar"
+    ],
+    "explanation": "El perfil marcado forma la vía común del tronco pulmonar. Más allá de la bifurcación se distinguen los perfiles de los dos sextos arcos aórticos.",
+    "sourcePages": [
+      15
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 52.81,
+        "y": 66.26
+      }
+    ],
+    "id": "q044",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p05-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La marca A señala la región evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 5"
+  },
+  {
+    "figureId": "guia-p05-f02",
+    "sourceId": "vascular15",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Cerdo de 10 mm",
+    "question": "¿Cómo se llama la región delimitada por el óvalo que señala A?",
+    "acceptedAnswers": [
+      "Conotronco",
+      "Cono tronco",
+      "Conotruncus",
+      "Tracto de salida cardíaco embrionario",
+      "Tracto de salida cardíaco",
+      "Tracto de salida del corazón",
+      "Tracto de salida común embrionario"
+    ],
+    "explanation": "El óvalo reúne el tracto de salida embrionario, denominado conotronco. En su interior se reconocen las dos vías de salida y el tejido que se interpone entre ellas.",
+    "sourcePages": [
+      15
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 54.31,
+        "y": 89.56
+      }
+    ],
+    "id": "q045",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p05-f02.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La marca A señala la zona delimitada por el óvalo.",
+    "imageCaption": "Guía de vasos embrionarios · página 5"
+  },
+  {
+    "figureId": "guia-p05-f01",
+    "sourceId": "vascular15",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Cerdo de 10 mm",
+    "question": "¿Qué estructura indica A?",
+    "acceptedAnswers": [
+      "Tabique bulbar",
+      "Septo bulbar",
+      "Septum bulbar",
+      "Tabique del bulbo cardíaco",
+      "Tabique del bulbo arterioso"
+    ],
+    "explanation": "A señala el tejido que separa las dos luces del tracto de salida. En este nivel de corte, el atlas identifica la separación como tabique bulbar.",
+    "sourcePages": [
+      15
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 38.39,
+        "y": 80.18
+      }
+    ],
+    "id": "q046",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p05-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La marca A señala la región evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 5"
+  },
+  {
+    "figureId": "guia-p11-f01",
+    "topic": "Sistema arterial",
+    "subtopic": "Remodelación del vaso señalado",
+    "question": "A marca un arco aórtico en un corte de pollo de 24 horas. ¿A qué arteria adulta contribuye su homólogo humano durante la remodelación?",
+    "acceptedAnswers": [
+      "Arteria maxilar",
+      "Arteria maxilar izquierda",
+      "Maxilar",
+      "Maxilar izquierda",
+      "Arteria maxilar interna",
+      "Arteria maxilar interna izquierda",
+      "Parte de la arteria maxilar",
+      "Parte de la arteria maxilar izquierda"
+    ],
+    "explanation": "La marca está en el primer arco aórtico izquierdo, en la conexión entre la aorta ventral y la dorsal. En humanos, su remanente contribuye a la arteria maxilar del mismo lado.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      4,
+      6
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 63.864,
+        "y": 69.461
+      }
+    ],
+    "id": "q047",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p11-f01.jpg",
+    "imageAlt": "Detalle de la cabeza de un embrión de pollo de 24 horas.",
+    "imageCaption": "Guía de vasos embrionarios · página 11"
+  },
+  {
+    "figureId": "guia-p11-f02",
+    "topic": "Sistema arterial",
+    "subtopic": "Remodelación de un par arterial",
+    "question": "A marca uno de los arcos aórticos en que se bifurca la vía de salida. En humanos, ¿a qué par de arterias definitivas aporta este mismo par de arcos?",
+    "acceptedAnswers": [
+      "Arterias pulmonares derecha e izquierda",
+      "Arterias pulmonares",
+      "Arteria pulmonar derecha e izquierda",
+      "Arterias pulmonares izquierda y derecha",
+      "Ramas pulmonares derecha e izquierda",
+      "Porción proximal de las arterias pulmonares",
+      "Porciones proximales de las arterias pulmonares",
+      "Partes proximales de las arterias pulmonares derecha e izquierda"
+    ],
+    "explanation": "A señala un sexto arco aórtico. Los segmentos proximales de ambos sextos arcos contribuyen a las arterias pulmonares derecha e izquierda.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      8,
+      10,
+      15
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 61.777,
+        "y": 43.568
+      }
+    ],
+    "id": "q048",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p11-f02.jpg",
+    "imageAlt": "Detalle de la región cardíaca de un embrión de cerdo de 10 mm.",
+    "imageCaption": "Guía de vasos embrionarios · página 11"
+  },
+  {
+    "figureId": "guia-p11-f03",
+    "topic": "Sistema venoso",
+    "subtopic": "Confluencia del vaso señalado",
+    "question": "En este corte de pollo de tres días, ¿qué vena se une al vaso marcado con A para formar la cardinal común del mismo lado?",
+    "acceptedAnswers": [
+      "Vena cardinal posterior izquierda",
+      "Vena cardinal posterior",
+      "Vena poscardinal",
+      "Vena poscardinal izquierda",
+      "Vena postcardinal",
+      "Vena postcardinal izquierda",
+      "Cardinal posterior izquierda",
+      "Cardinal posterior"
+    ],
+    "explanation": "A señala la vena cardinal anterior izquierda. Esta se une con la vena cardinal posterior izquierda y juntas forman la cardinal común que se dirige al seno venoso.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      12,
+      22
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 57.295,
+        "y": 32.961
+      }
+    ],
+    "id": "q049",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p11-f03.jpg",
+    "imageAlt": "Detalle de la cabeza de un embrión de pollo de tres días.",
+    "imageCaption": "Guía de vasos embrionarios · página 11"
+  },
+  {
+    "figureId": "guia-p11-f04",
+    "topic": "Sistema arterial",
+    "subtopic": "Relación entre vaso y prominencia",
+    "question": "En este corte de cerdo de 10 mm, ¿qué vaso embrionario discurre dentro de la prominencia faríngea marcada con A?",
+    "acceptedAnswers": [
+      "Tercer arco aórtico",
+      "III arco aórtico",
+      "Arco aórtico III",
+      "Arco aórtico 3",
+      "3er arco aórtico",
+      "Tercer arco aórtico embrionario"
+    ],
+    "explanation": "A marca el tercer arco faríngeo, una prominencia de tejido. La luz del tercer arco aórtico se reconoce dentro de esa prominencia y se continúa con la aorta dorsal.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      3,
+      14
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 70.652,
+        "y": 35.569
+      }
+    ],
+    "id": "q050",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p11-f04.jpg",
+    "imageAlt": "Detalle de la región faríngea de un embrión de cerdo de 10 mm.",
+    "imageCaption": "Guía de vasos embrionarios · página 11"
+  },
+  {
+    "figureId": "guia-p06-f01",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Canal lateral izquierdo en la imagen",
+    "question": "En este corte próximo al tracto de salida, ¿qué vena señala A en el lado izquierdo de la imagen?",
+    "acceptedAnswers": [
+      "Vena precardinal",
+      "Vena cardinal anterior",
+      "Cardinal anterior",
+      "Precardinal",
+      "Venas precardinales",
+      "Venas cardinales anteriores"
+    ],
+    "explanation": "La pauta ubica aquí una cardinal anterior o precardinal. Es uno de los perfiles venosos laterales a las aortas dorsales. Las cardinales anteriores reciben el retorno de la zona cefálica.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      28,
+      22
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 25.586,
+        "y": 24.532
+      }
+    ],
+    "id": "q051",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p06-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La flecha A indica la zona evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 6"
+  },
+  {
+    "figureId": "guia-p06-f01",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Canal lateral derecho en la imagen",
+    "question": "¿Cómo se denomina el canal venoso señalado en A, a la derecha de la imagen y lateral al perfil arterial redondeado?",
+    "acceptedAnswers": [
+      "Vena precardinal",
+      "Vena cardinal anterior",
+      "Cardinal anterior",
+      "Precardinal",
+      "Venas precardinales",
+      "Venas cardinales anteriores"
+    ],
+    "explanation": "Es el segundo perfil precardinal del mismo corte. Las dos cardinales anteriores conducen el drenaje cefálico de sus respectivos lados hacia la confluencia cardinal.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      28,
+      22
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 76.972,
+        "y": 23.701
+      }
+    ],
+    "id": "q052",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p06-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La flecha A indica la zona evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 6"
+  },
+  {
+    "figureId": "guia-p06-f01",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Luz del tracto de salida",
+    "question": "En la masa redondeada del tracto de salida cardíaco, ¿a qué estructura corresponde la luz pequeña señalada con A?",
+    "acceptedAnswers": [
+      "Tronco aórtico",
+      "Tronco de salida aórtica",
+      "Aortic trunk"
+    ],
+    "explanation": "En este nivel, la pauta señala el tronco aórtico dentro del tracto de salida. Para ubicarlo, se sigue la luz pequeña en el interior de la masa redondeada próxima al corazón.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      28
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 39.019,
+        "y": 65.904
+      }
+    ],
+    "id": "q053",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p06-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La flecha A indica la zona evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 6"
+  },
+  {
+    "figureId": "guia-p07-f01",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Perfil arterial superior izquierdo en la imagen",
+    "question": "En la parte superior del corte, ¿qué vaso arterial par representa el perfil redondeado marcado a la izquierda de la imagen?",
+    "acceptedAnswers": [
+      "Aorta dorsal",
+      "Arteria aorta dorsal",
+      "Aorta dorsal embrionaria",
+      "Aortas dorsales"
+    ],
+    "explanation": "La marca cae en uno de los dos perfiles de las aortas dorsales. En este plano ambos vasos son más cercanos al eje que los canales cardinales comunes.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      29,
+      3
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 39.587,
+        "y": 9.787
+      }
+    ],
+    "id": "q054",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p07-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La flecha A indica la zona evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 7"
+  },
+  {
+    "figureId": "guia-p07-f01",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Perfil arterial superior derecho en la imagen",
+    "question": "Identifica el perfil vascular arterial indicado con A a la derecha del eje en este corte.",
+    "acceptedAnswers": [
+      "Aorta dorsal",
+      "Arteria aorta dorsal",
+      "Aorta dorsal embrionaria",
+      "Aortas dorsales"
+    ],
+    "explanation": "A indica la otra aorta dorsal del par en el corte de la desembocadura venosa. Observa la posición de ambos perfiles redondeados respecto del eje.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      29,
+      3
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 64.54,
+        "y": 10.426
+      }
+    ],
+    "id": "q055",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p07-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La flecha A indica la zona evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 7"
+  },
+  {
+    "figureId": "guia-p07-f01",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Canal lateral izquierdo en la desembocadura",
+    "question": "¿Qué vena de la entrada al corazón corresponde al canal lateral marcado con A en la mitad izquierda de la imagen?",
+    "acceptedAnswers": [
+      "Vena cardinal común",
+      "Cardinal común",
+      "Conducto de Cuvier",
+      "Vena cardinal común embrionaria",
+      "Venas cardinales comunes"
+    ],
+    "explanation": "El canal corresponde a una cardinal común o conducto de Cuvier. Se forma por la unión de las cardinales anterior y posterior de su lado y desemboca en el seno venoso.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      29,
+      22
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 26.079,
+        "y": 22.34
+      }
+    ],
+    "id": "q056",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p07-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La flecha A indica la zona evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 7"
+  },
+  {
+    "figureId": "guia-p07-f01",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Canal lateral derecho en la desembocadura",
+    "question": "¿Cómo se llama el canal venoso situado junto a A en la mitad derecha de la imagen, lateral al perfil arterial superior?",
+    "acceptedAnswers": [
+      "Vena cardinal común",
+      "Cardinal común",
+      "Conducto de Cuvier",
+      "Vena cardinal común embrionaria",
+      "Venas cardinales comunes"
+    ],
+    "explanation": "En el esquema que acompaña el corte, las cardinales comunes son los canales laterales que llegan al seno venoso. La flecha marca el borde lateral de ese segundo perfil en la pauta.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      29,
+      22
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 80.488,
+        "y": 24.255
+      }
+    ],
+    "id": "q057",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p07-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La flecha A indica la zona evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 7"
+  },
+  {
+    "figureId": "guia-p07-f01",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Cámara colectora de retorno",
+    "question": "¿Qué cámara colectora del corazón primitivo señala A en la zona de llegada de las venas?",
+    "acceptedAnswers": [
+      "Seno venoso",
+      "Seno venoso embrionario",
+      "Sinus venosus",
+      "Seno venoso del corazón primitivo"
+    ],
+    "explanation": "El seno venoso recibe el retorno de los sistemas cardinal, vitelino y umbilical. En este corte se reconoce en la zona de comunicación con el atrio primitivo.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      29,
+      21,
+      22
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 29.456,
+        "y": 47.66
+      }
+    ],
+    "id": "q058",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p07-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La flecha A indica la zona evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 7"
+  },
+  {
+    "figureId": "guia-p07-f01",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Pliegue en la entrada al atrio",
+    "question": "¿Cómo se llama el pliegue de tejido señalado con A en el límite de la entrada venosa al atrio?",
+    "acceptedAnswers": [
+      "Válvula sinoatrial",
+      "Válvula sinoauricular",
+      "Valva sinoatrial",
+      "Valva sinoauricular",
+      "Válvula del seno venoso",
+      "Válvula venosa sinoatrial"
+    ],
+    "explanation": "La válvula sinoatrial o sinoauricular se ubica en la comunicación del seno venoso con el atrio primitivo. El rótulo señala el pliegue tisular de ese borde.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      29,
+      21
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 29.081,
+        "y": 64.043
+      }
+    ],
+    "id": "q059",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p07-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La flecha A indica la zona evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 7"
+  },
+  {
+    "figureId": "guia-p08-f01",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Canal dorsolateral del tronco",
+    "question": "En el corte del tronco a nivel del esbozo del miembro anterior, ¿qué vena se indica con A junto al grupo de perfiles tubulares?",
+    "acceptedAnswers": [
+      "Vena cardinal posterior",
+      "Vena postcardinal",
+      "Vena poscardinal",
+      "Cardinal posterior",
+      "Postcardinal",
+      "Poscardinal"
+    ],
+    "explanation": "La pauta identifica el perfil dorsolateral como vena cardinal posterior. Este sistema recoge el retorno del tronco y converge con la cardinal anterior de su lado.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      30,
+      22
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 69.444,
+        "y": 43.038
+      }
+    ],
+    "id": "q060",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p08-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La flecha A indica la zona evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 8"
+  },
+  {
+    "figureId": "guia-p09-f01",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Canal receptor en el campo hepático",
+    "question": "En este corte de la región hepática, ¿qué vaso de retorno al corazón corresponde al canal señalado a la izquierda de la imagen?",
+    "acceptedAnswers": [
+      "Vena cava inferior",
+      "Cava inferior",
+      "VCI",
+      "Vena cava inferior embrionaria"
+    ],
+    "explanation": "La pauta señala la vena cava inferior en el canal receptor de la izquierda de la imagen. A este nivel recibe sangre desde el conducto venoso, que se continúa con ella.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      37,
+      38
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 31.444,
+        "y": 48.378
+      }
+    ],
+    "id": "q061",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p09-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La flecha A indica la zona evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 9"
+  },
+  {
+    "figureId": "guia-p09-f01",
+    "topic": "Diagnóstico embrionario",
+    "subtopic": "Canal intrahepático conectado con el retorno central",
+    "question": "¿Cómo se denomina el canal fetal indicado por A a la derecha de la imagen, en continuidad con la vena cava inferior?",
+    "acceptedAnswers": [
+      "Conducto venoso",
+      "Ductus venoso",
+      "Conducto venoso de Arancio",
+      "Conducto de Arancio",
+      "Ductus venosus",
+      "Ducto venoso",
+      "Ducto venoso de Arancio"
+    ],
+    "explanation": "El conducto venoso permite que parte de la sangre que llega por la vena umbilical izquierda alcance la cava inferior. La región hepática y la continuidad vascular permiten ubicarlo en este corte.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      37,
+      38,
+      34
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 59.415,
+        "y": 57.227
+      }
+    ],
+    "id": "q062",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p09-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La flecha A indica la zona evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 9"
+  },
+  {
+    "figureId": "guia-p12-f01",
+    "topic": "Relaciones embrionarias",
+    "subtopic": "Cámara previa a la válvula",
+    "question": "¿Qué cámara colectora queda del lado venoso del pliegue señalado en A, antes de la comunicación con el atrio primitivo?",
+    "acceptedAnswers": [
+      "Seno venoso",
+      "Seno venoso embrionario",
+      "Sinus venosus",
+      "Seno venoso del corazón primitivo"
+    ],
+    "explanation": "El pliegue marcado en la estación E es la válvula sinoatrial. El lado que recibe las venas corresponde al seno venoso, desde donde la sangre entra al atrio primitivo.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      29,
+      21
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 31.64,
+        "y": 59.268
+      }
+    ],
+    "id": "q063",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p12-f01.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La flecha A indica la zona evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 12"
+  },
+  {
+    "figureId": "guia-p12-f02",
+    "topic": "Circulación fetal y neonatal",
+    "subtopic": "Remanente del conducto tras el nacimiento",
+    "question": "¿En qué ligamento se transforma el vaso marcado cuando se oblitera después del nacimiento?",
+    "acceptedAnswers": [
+      "Ligamento venoso",
+      "Ligamento venoso del hígado",
+      "Ligamento de Arancio",
+      "Ligamento venoso de Arancio",
+      "Ligamentum venosum"
+    ],
+    "explanation": "El vaso señalado en la estación F es el conducto venoso. Tras el nacimiento se oblitera y deja el ligamento venoso del hígado. La umbilical izquierda deja el ligamento redondo.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      35,
+      37
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 60.606,
+        "y": 51.268
+      }
+    ],
+    "id": "q064",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p12-f02.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La flecha A indica la zona evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 12"
+  },
+  {
+    "figureId": "guia-p12-f03",
+    "topic": "Relaciones embrionarias",
+    "subtopic": "Vena que se une al canal del tronco",
+    "question": "¿Con qué vena del mismo lado se une el canal marcado para formar la vena cardinal común?",
+    "acceptedAnswers": [
+      "Vena cardinal anterior",
+      "Vena precardinal",
+      "Cardinal anterior",
+      "Precardinal"
+    ],
+    "explanation": "El canal marcado en la estación G es la cardinal posterior. Se une a la cardinal anterior o precardinal de su lado y forma la cardinal común que alcanza el seno venoso.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      22,
+      30
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 69.032,
+        "y": 41.59
+      }
+    ],
+    "id": "q065",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p12-f03.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La flecha A indica la zona evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 12"
+  },
+  {
+    "figureId": "guia-p12-f04",
+    "topic": "Relaciones embrionarias",
+    "subtopic": "Territorio de drenaje de la vena lateral",
+    "question": "¿Qué región del embrión aporta principalmente el retorno venoso a la vena señalada con A?",
+    "acceptedAnswers": [
+      "Región cefálica",
+      "Cabeza",
+      "Región craneal",
+      "Cráneo",
+      "Encéfalo",
+      "Plexos cerebrales",
+      "Plexos venosos cerebrales",
+      "La cabeza",
+      "Plexos cerebrales anterior medio y posterior"
+    ],
+    "explanation": "La vena señalada en la estación H es la precardinal o cardinal anterior. La clase describe que recibe sangre desde los plexos cerebrales anterior, medio y posterior.",
+    "sourceId": "vascular15",
+    "sourcePages": [
+      22,
+      28
+    ],
+    "imageMarkers": [
+      {
+        "label": "A",
+        "x": 80.471,
+        "y": 26.98
+      }
+    ],
+    "id": "q066",
+    "type": "Respuesta escrita",
+    "image": "figures/vasos-embrionarios/guia-p12-f04.jpg",
+    "imageAlt": "Microfotografía de un corte de embrión de cerdo de 10 mm. La flecha A indica la zona evaluada.",
+    "imageCaption": "Guía de vasos embrionarios · página 12"
+  }
+]
