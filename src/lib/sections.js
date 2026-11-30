@@ -136,6 +136,7 @@ export const STUDY_SECTIONS = {
       bank: 'gimkana-laminas-hematopoyesis',
       figures: 'hemato-laminas',
       pautaPages: 19,
+      arrowMarkers: true,
       classLabel: 'Clase 14 HE',
       sidebarTitle: 'Láminas de hematopoyesis',
       description: 'Escribe el nombre de la célula, la estructura o la región marcada con A. La sesión completa recorre las 18 láminas en orden aleatorio.',

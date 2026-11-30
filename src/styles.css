@@ -65,6 +65,67 @@
   max-width: 490px;
 }
 
+.figure-canvas-arrows {
+  --arrow-gutter: 23px;
+  --arrow-padding: 5px;
+  padding: var(--arrow-padding) var(--arrow-gutter);
+}
+
+.gimkana-study .figure-canvas-arrows {
+  max-width: calc(490px + 2 * var(--arrow-gutter));
+}
+
+.figure-arrows {
+  position: absolute;
+  inset: var(--arrow-padding) var(--arrow-gutter);
+  pointer-events: none;
+}
+
+.figure-arrow {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.figure-arrow-line,
+.figure-arrow-head {
+  fill: none;
+  stroke: #8e272b;
+  stroke-width: 1.5px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.figure-arrow-outline {
+  stroke: #fff;
+  stroke-width: 3px;
+}
+
+.figure-arrow-label {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  transform: translateY(-50%);
+  border: 1px solid #8e272b;
+  border-radius: 3px;
+  background: #fff;
+  color: #8e272b;
+  font-size: 10px;
+  line-height: 1;
+}
+
+.figure-arrow-label-left {
+  right: calc(100% + 3px);
+}
+
+.figure-arrow-label-right {
+  left: calc(100% + 3px);
+}
+
 .short-answer-field {
   display: grid;
   gap: 8px;
